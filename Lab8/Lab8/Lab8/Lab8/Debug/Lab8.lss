@@ -1,0 +1,1425 @@
+
+Lab8.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         0000099a  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .data         00000400  00802000  0000099a  00000a2e  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  2 .bss          00000202  00802400  00802400  00000e2e  2**0
+                  ALLOC
+  3 .comment      00000030  00000000  00000000  00000e2e  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  00000e60  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 00000090  00000000  00000000  00000ea0  2**3
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   0000583e  00000000  00000000  00000f30  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 00003cc2  00000000  00000000  0000676e  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   00000943  00000000  00000000  0000a430  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  000001dc  00000000  00000000  0000ad74  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    00004ac3  00000000  00000000  0000af50  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    000003b4  00000000  00000000  0000fa13  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000060  00000000  00000000  0000fdc7  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	0c 94 40 01 	jmp	0x280	; 0x280 <__ctors_end>
+   4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+   8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+   c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  10:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  14:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  18:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  1c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  20:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  24:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  28:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  2c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  30:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  34:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  38:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  3c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  40:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  44:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  48:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  4c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  50:	0c 94 ea 02 	jmp	0x5d4	; 0x5d4 <__vector_20>
+  54:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  58:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  5c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  60:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  64:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  68:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  6c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  70:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  74:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  78:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  7c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  80:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  84:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  88:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  8c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  90:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  94:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  98:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  9c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  a0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  a4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  a8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  ac:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  b0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  b4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  b8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  bc:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  c0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  c4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  c8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  cc:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  d0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  d4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  d8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  dc:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  e0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  e4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  e8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  ec:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  f0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  f4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  f8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+  fc:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 100:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 104:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 108:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 10c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 110:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 114:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 118:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 11c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 120:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 124:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 128:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 12c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 130:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 134:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 138:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 13c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 140:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 144:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 148:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 14c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 150:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 154:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 158:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 15c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 160:	0c 94 31 03 	jmp	0x662	; 0x662 <__vector_88>
+ 164:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 168:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 16c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 170:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 174:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 178:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 17c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 180:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 184:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 188:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 18c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 190:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 194:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 198:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 19c:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1a0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1a4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1a8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1ac:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1b0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1b4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1b8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1bc:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1c0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1c4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1c8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1cc:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1d0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1d4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1d8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1dc:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1e0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1e4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1e8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1ec:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1f0:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1f4:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1f8:	0c 94 66 01 	jmp	0x2cc	; 0x2cc <__bad_interrupt>
+ 1fc:	c0 03       	fmuls	r20, r16
+ 1fe:	e4 03       	fmuls	r22, r20
+ 200:	98 04       	cpc	r9, r8
+ 202:	1a 04       	cpc	r1, r10
+ 204:	3e 04       	cpc	r3, r14
+ 206:	62 04       	cpc	r6, r2
+ 208:	98 04       	cpc	r9, r8
+ 20a:	98 04       	cpc	r9, r8
+ 20c:	98 04       	cpc	r9, r8
+ 20e:	98 04       	cpc	r9, r8
+ 210:	98 04       	cpc	r9, r8
+ 212:	98 04       	cpc	r9, r8
+ 214:	98 04       	cpc	r9, r8
+ 216:	98 04       	cpc	r9, r8
+ 218:	98 04       	cpc	r9, r8
+ 21a:	98 04       	cpc	r9, r8
+ 21c:	98 04       	cpc	r9, r8
+ 21e:	ae 03       	fmulsu	r18, r22
+ 220:	98 04       	cpc	r9, r8
+ 222:	98 04       	cpc	r9, r8
+ 224:	98 04       	cpc	r9, r8
+ 226:	50 04       	cpc	r5, r0
+ 228:	98 04       	cpc	r9, r8
+ 22a:	98 04       	cpc	r9, r8
+ 22c:	98 04       	cpc	r9, r8
+ 22e:	98 04       	cpc	r9, r8
+ 230:	98 04       	cpc	r9, r8
+ 232:	74 04       	cpc	r7, r4
+ 234:	86 04       	cpc	r8, r6
+ 236:	98 04       	cpc	r9, r8
+ 238:	d2 03       	fmuls	r21, r18
+ 23a:	98 04       	cpc	r9, r8
+ 23c:	f6 03       	fmuls	r23, r22
+ 23e:	2c 04       	cpc	r2, r12
+ 240:	98 04       	cpc	r9, r8
+ 242:	98 04       	cpc	r9, r8
+ 244:	98 04       	cpc	r9, r8
+ 246:	08 04       	cpc	r0, r8
+
+00000248 <__trampolines_start>:
+ 248:	0c 94 62 04 	jmp	0x8c4	; 0x8c4 <__EEPROM_REGION_LENGTH__+0xc4>
+ 24c:	0c 94 e4 03 	jmp	0x7c8	; 0x7c8 <__vector_88+0x166>
+ 250:	0c 94 98 04 	jmp	0x930	; 0x930 <__EEPROM_REGION_LENGTH__+0x130>
+ 254:	0c 94 3e 04 	jmp	0x87c	; 0x87c <__EEPROM_REGION_LENGTH__+0x7c>
+ 258:	0c 94 f6 03 	jmp	0x7ec	; 0x7ec <__vector_88+0x18a>
+ 25c:	0c 94 c0 03 	jmp	0x780	; 0x780 <__vector_88+0x11e>
+ 260:	0c 94 ae 03 	jmp	0x75c	; 0x75c <__vector_88+0xfa>
+ 264:	0c 94 2c 04 	jmp	0x858	; 0x858 <__EEPROM_REGION_LENGTH__+0x58>
+ 268:	0c 94 50 04 	jmp	0x8a0	; 0x8a0 <__EEPROM_REGION_LENGTH__+0xa0>
+ 26c:	0c 94 08 04 	jmp	0x810	; 0x810 <__EEPROM_REGION_LENGTH__+0x10>
+ 270:	0c 94 86 04 	jmp	0x90c	; 0x90c <__EEPROM_REGION_LENGTH__+0x10c>
+ 274:	0c 94 1a 04 	jmp	0x834	; 0x834 <__EEPROM_REGION_LENGTH__+0x34>
+ 278:	0c 94 74 04 	jmp	0x8e8	; 0x8e8 <__EEPROM_REGION_LENGTH__+0xe8>
+ 27c:	0c 94 d2 03 	jmp	0x7a4	; 0x7a4 <__vector_88+0x142>
+
+00000280 <__ctors_end>:
+ 280:	11 24       	eor	r1, r1
+ 282:	1f be       	out	0x3f, r1	; 63
+ 284:	cf ef       	ldi	r28, 0xFF	; 255
+ 286:	cd bf       	out	0x3d, r28	; 61
+ 288:	df e3       	ldi	r29, 0x3F	; 63
+ 28a:	de bf       	out	0x3e, r29	; 62
+ 28c:	00 e0       	ldi	r16, 0x00	; 0
+ 28e:	0c bf       	out	0x3c, r16	; 60
+ 290:	18 be       	out	0x38, r1	; 56
+ 292:	19 be       	out	0x39, r1	; 57
+ 294:	1a be       	out	0x3a, r1	; 58
+ 296:	1b be       	out	0x3b, r1	; 59
+
+00000298 <__do_copy_data>:
+ 298:	14 e2       	ldi	r17, 0x24	; 36
+ 29a:	a0 e0       	ldi	r26, 0x00	; 0
+ 29c:	b0 e2       	ldi	r27, 0x20	; 32
+ 29e:	ea e9       	ldi	r30, 0x9A	; 154
+ 2a0:	f9 e0       	ldi	r31, 0x09	; 9
+ 2a2:	00 e0       	ldi	r16, 0x00	; 0
+ 2a4:	0b bf       	out	0x3b, r16	; 59
+ 2a6:	02 c0       	rjmp	.+4      	; 0x2ac <__do_copy_data+0x14>
+ 2a8:	07 90       	elpm	r0, Z+
+ 2aa:	0d 92       	st	X+, r0
+ 2ac:	a0 30       	cpi	r26, 0x00	; 0
+ 2ae:	b1 07       	cpc	r27, r17
+ 2b0:	d9 f7       	brne	.-10     	; 0x2a8 <__do_copy_data+0x10>
+ 2b2:	1b be       	out	0x3b, r1	; 59
+
+000002b4 <__do_clear_bss>:
+ 2b4:	26 e2       	ldi	r18, 0x26	; 38
+ 2b6:	a0 e0       	ldi	r26, 0x00	; 0
+ 2b8:	b4 e2       	ldi	r27, 0x24	; 36
+ 2ba:	01 c0       	rjmp	.+2      	; 0x2be <.do_clear_bss_start>
+
+000002bc <.do_clear_bss_loop>:
+ 2bc:	1d 92       	st	X+, r1
+
+000002be <.do_clear_bss_start>:
+ 2be:	a2 30       	cpi	r26, 0x02	; 2
+ 2c0:	b2 07       	cpc	r27, r18
+ 2c2:	e1 f7       	brne	.-8      	; 0x2bc <.do_clear_bss_loop>
+ 2c4:	0e 94 c1 01 	call	0x382	; 0x382 <main>
+ 2c8:	0c 94 cb 04 	jmp	0x996	; 0x996 <_exit>
+
+000002cc <__bad_interrupt>:
+ 2cc:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+000002d0 <clock_init>:
+ 2d0:	8f 93       	push	r24
+ 2d2:	82 e0       	ldi	r24, 0x02	; 2
+ 2d4:	80 93 50 00 	sts	0x0050, r24	; 0x800050 <__TEXT_REGION_LENGTH__+0x7de050>
+
+000002d8 <check32MHzStatus>:
+ 2d8:	80 91 51 00 	lds	r24, 0x0051	; 0x800051 <__TEXT_REGION_LENGTH__+0x7de051>
+ 2dc:	81 ff       	sbrs	r24, 1
+ 2de:	fc cf       	rjmp	.-8      	; 0x2d8 <check32MHzStatus>
+ 2e0:	88 ed       	ldi	r24, 0xD8	; 216
+ 2e2:	80 93 34 00 	sts	0x0034, r24	; 0x800034 <__TEXT_REGION_LENGTH__+0x7de034>
+ 2e6:	81 e0       	ldi	r24, 0x01	; 1
+ 2e8:	80 93 40 00 	sts	0x0040, r24	; 0x800040 <__TEXT_REGION_LENGTH__+0x7de040>
+
+000002ec <skip32MHZ_enable>:
+ 2ec:	88 ed       	ldi	r24, 0xD8	; 216
+ 2ee:	80 93 34 00 	sts	0x0034, r24	; 0x800034 <__TEXT_REGION_LENGTH__+0x7de034>
+ 2f2:	80 e0       	ldi	r24, 0x00	; 0
+ 2f4:	80 93 41 00 	sts	0x0041, r24	; 0x800041 <__TEXT_REGION_LENGTH__+0x7de041>
+ 2f8:	8f 91       	pop	r24
+ 2fa:	08 95       	ret
+
+000002fc <update_waveform>:
+void pin_setup(void);
+void usartd0_init(void);
+void update_waveform(void);
+
+// Function to update the waveform buffer
+void update_waveform(void) {
+ 2fc:	cf 93       	push	r28
+ 2fe:	df 93       	push	r29
+ 300:	1f 92       	push	r1
+ 302:	1f 92       	push	r1
+ 304:	cd b7       	in	r28, 0x3d	; 61
+ 306:	de b7       	in	r29, 0x3e	; 62
+    // Copy the appropriate waveform to the sine buffer
+    for (int i = 0; i < 256; i++) {
+ 308:	19 82       	std	Y+1, r1	; 0x01
+ 30a:	1a 82       	std	Y+2, r1	; 0x02
+ 30c:	2e c0       	rjmp	.+92     	; 0x36a <update_waveform+0x6e>
+        if (using_decay) {
+ 30e:	80 91 00 24 	lds	r24, 0x2400	; 0x802400 <__data_end>
+ 312:	88 23       	and	r24, r24
+ 314:	99 f0       	breq	.+38     	; 0x33c <update_waveform+0x40>
+            sine[i] = decaywave[i];
+ 316:	89 81       	ldd	r24, Y+1	; 0x01
+ 318:	9a 81       	ldd	r25, Y+2	; 0x02
+ 31a:	88 0f       	add	r24, r24
+ 31c:	99 1f       	adc	r25, r25
+ 31e:	80 50       	subi	r24, 0x00	; 0
+ 320:	9e 4d       	sbci	r25, 0xDE	; 222
+ 322:	fc 01       	movw	r30, r24
+ 324:	20 81       	ld	r18, Z
+ 326:	31 81       	ldd	r19, Z+1	; 0x01
+ 328:	89 81       	ldd	r24, Y+1	; 0x01
+ 32a:	9a 81       	ldd	r25, Y+2	; 0x02
+ 32c:	88 0f       	add	r24, r24
+ 32e:	99 1f       	adc	r25, r25
+ 330:	8f 5f       	subi	r24, 0xFF	; 255
+ 332:	9b 4d       	sbci	r25, 0xDB	; 219
+ 334:	fc 01       	movw	r30, r24
+ 336:	20 83       	st	Z, r18
+ 338:	31 83       	std	Z+1, r19	; 0x01
+ 33a:	12 c0       	rjmp	.+36     	; 0x360 <update_waveform+0x64>
+        } else {
+            sine[i] = sinewave[i];
+ 33c:	89 81       	ldd	r24, Y+1	; 0x01
+ 33e:	9a 81       	ldd	r25, Y+2	; 0x02
+ 340:	88 0f       	add	r24, r24
+ 342:	99 1f       	adc	r25, r25
+ 344:	80 50       	subi	r24, 0x00	; 0
+ 346:	90 4e       	sbci	r25, 0xE0	; 224
+ 348:	fc 01       	movw	r30, r24
+ 34a:	20 81       	ld	r18, Z
+ 34c:	31 81       	ldd	r19, Z+1	; 0x01
+ 34e:	89 81       	ldd	r24, Y+1	; 0x01
+ 350:	9a 81       	ldd	r25, Y+2	; 0x02
+ 352:	88 0f       	add	r24, r24
+ 354:	99 1f       	adc	r25, r25
+ 356:	8f 5f       	subi	r24, 0xFF	; 255
+ 358:	9b 4d       	sbci	r25, 0xDB	; 219
+ 35a:	fc 01       	movw	r30, r24
+ 35c:	20 83       	st	Z, r18
+ 35e:	31 83       	std	Z+1, r19	; 0x01
+void update_waveform(void);
+
+// Function to update the waveform buffer
+void update_waveform(void) {
+    // Copy the appropriate waveform to the sine buffer
+    for (int i = 0; i < 256; i++) {
+ 360:	89 81       	ldd	r24, Y+1	; 0x01
+ 362:	9a 81       	ldd	r25, Y+2	; 0x02
+ 364:	01 96       	adiw	r24, 0x01	; 1
+ 366:	89 83       	std	Y+1, r24	; 0x01
+ 368:	9a 83       	std	Y+2, r25	; 0x02
+ 36a:	89 81       	ldd	r24, Y+1	; 0x01
+ 36c:	9a 81       	ldd	r25, Y+2	; 0x02
+ 36e:	8f 3f       	cpi	r24, 0xFF	; 255
+ 370:	91 05       	cpc	r25, r1
+ 372:	69 f2       	breq	.-102    	; 0x30e <update_waveform+0x12>
+ 374:	64 f2       	brlt	.-104    	; 0x30e <update_waveform+0x12>
+            sine[i] = decaywave[i];
+        } else {
+            sine[i] = sinewave[i];
+        }
+    }
+}
+ 376:	00 00       	nop
+ 378:	0f 90       	pop	r0
+ 37a:	0f 90       	pop	r0
+ 37c:	df 91       	pop	r29
+ 37e:	cf 91       	pop	r28
+ 380:	08 95       	ret
+
+00000382 <main>:
+
+int main(void)
+{
+ 382:	cf 93       	push	r28
+ 384:	df 93       	push	r29
+ 386:	cd b7       	in	r28, 0x3d	; 61
+ 388:	de b7       	in	r29, 0x3e	; 62
+    // Initialize system clock to 32MHz
+    clock_init();
+ 38a:	0e 94 68 01 	call	0x2d0	; 0x2d0 <clock_init>
+    
+    // Initialize the sine buffer with the normal sine wave
+    update_waveform();
+ 38e:	0e 94 7e 01 	call	0x2fc	; 0x2fc <update_waveform>
+    
+    // Set up pins first
+    pin_setup();
+ 392:	0e 94 9e 02 	call	0x53c	; 0x53c <pin_setup>
+    
+    // Initialize peripherals
+    dac_init();
+ 396:	0e 94 e2 01 	call	0x3c4	; 0x3c4 <dac_init>
+    tcc0_init();
+ 39a:	0e 94 fd 01 	call	0x3fa	; 0x3fa <tcc0_init>
+    tcc1_init();
+ 39e:	0e 94 0e 02 	call	0x41c	; 0x41c <tcc1_init>
+    event_init();
+ 3a2:	0e 94 30 02 	call	0x460	; 0x460 <event_init>
+    dma_init();
+ 3a6:	0e 94 3d 02 	call	0x47a	; 0x47a <dma_init>
+    usartd0_init();
+ 3aa:	0e 94 ba 02 	call	0x574	; 0x574 <usartd0_init>
+    
+    // Enable low-level interrupts in the PMIC
+    PMIC.CTRL |= PMIC_LOLVLEN_bm;
+ 3ae:	80 ea       	ldi	r24, 0xA0	; 160
+ 3b0:	90 e0       	ldi	r25, 0x00	; 0
+ 3b2:	20 ea       	ldi	r18, 0xA0	; 160
+ 3b4:	30 e0       	ldi	r19, 0x00	; 0
+ 3b6:	f9 01       	movw	r30, r18
+ 3b8:	22 81       	ldd	r18, Z+2	; 0x02
+ 3ba:	21 60       	ori	r18, 0x01	; 1
+ 3bc:	fc 01       	movw	r30, r24
+ 3be:	22 83       	std	Z+2, r18	; 0x02
+    
+    // Enable global interrupts
+    sei();
+ 3c0:	78 94       	sei
+    
+
+    while(1){
+  
+    }
+ 3c2:	ff cf       	rjmp	.-2      	; 0x3c2 <main+0x40>
+
+000003c4 <dac_init>:
+}
+
+void dac_init(void) {
+ 3c4:	cf 93       	push	r28
+ 3c6:	df 93       	push	r29
+ 3c8:	cd b7       	in	r28, 0x3d	; 61
+ 3ca:	de b7       	in	r29, 0x3e	; 62
+    // Use AREFB as reference with right-adjusted data
+    DACA.CTRLC = DAC_REFSEL_AREFB_gc;
+ 3cc:	80 e0       	ldi	r24, 0x00	; 0
+ 3ce:	93 e0       	ldi	r25, 0x03	; 3
+ 3d0:	28 e1       	ldi	r18, 0x18	; 24
+ 3d2:	fc 01       	movw	r30, r24
+ 3d4:	22 83       	std	Z+2, r18	; 0x02
+    
+    // Single channel mode (only channel 1)
+    // Enable event triggering for channel 1
+    DACA.CTRLB = DAC_CHSEL_SINGLE1_gc | DAC_CH1TRIG_bm;
+ 3d6:	80 e0       	ldi	r24, 0x00	; 0
+ 3d8:	93 e0       	ldi	r25, 0x03	; 3
+ 3da:	22 e2       	ldi	r18, 0x22	; 34
+ 3dc:	fc 01       	movw	r30, r24
+ 3de:	21 83       	std	Z+1, r18	; 0x01
+    
+    // Configure DAC to convert on event channel 0
+    DACA.EVCTRL = DAC_EVSEL_0_gc;
+ 3e0:	80 e0       	ldi	r24, 0x00	; 0
+ 3e2:	93 e0       	ldi	r25, 0x03	; 3
+ 3e4:	fc 01       	movw	r30, r24
+ 3e6:	13 82       	std	Z+3, r1	; 0x03
+    
+    // Enable channel 1 and the DAC module
+    DACA.CTRLA = DAC_CH1EN_bm | DAC_ENABLE_bm;
+ 3e8:	80 e0       	ldi	r24, 0x00	; 0
+ 3ea:	93 e0       	ldi	r25, 0x03	; 3
+ 3ec:	29 e0       	ldi	r18, 0x09	; 9
+ 3ee:	fc 01       	movw	r30, r24
+ 3f0:	20 83       	st	Z, r18
+}
+ 3f2:	00 00       	nop
+ 3f4:	df 91       	pop	r29
+ 3f6:	cf 91       	pop	r28
+ 3f8:	08 95       	ret
+
+000003fa <tcc0_init>:
+
+void tcc0_init(void) {
+ 3fa:	cf 93       	push	r28
+ 3fc:	df 93       	push	r29
+ 3fe:	cd b7       	in	r28, 0x3d	; 61
+ 400:	de b7       	in	r29, 0x3e	; 62
+    // Clear count register
+    TCC0.CNT = 0;
+ 402:	80 e0       	ldi	r24, 0x00	; 0
+ 404:	98 e0       	ldi	r25, 0x08	; 8
+ 406:	fc 01       	movw	r30, r24
+ 408:	10 a2       	std	Z+32, r1	; 0x20
+ 40a:	11 a2       	std	Z+33, r1	; 0x21
+    
+    // Initialize with timer stopped
+    TCC0.CTRLA = TC_CLKSEL_OFF_gc;
+ 40c:	80 e0       	ldi	r24, 0x00	; 0
+ 40e:	98 e0       	ldi	r25, 0x08	; 8
+ 410:	fc 01       	movw	r30, r24
+ 412:	10 82       	st	Z, r1
+    
+}
+ 414:	00 00       	nop
+ 416:	df 91       	pop	r29
+ 418:	cf 91       	pop	r28
+ 41a:	08 95       	ret
+
+0000041c <tcc1_init>:
+// For key press
+void tcc1_init(void) {
+ 41c:	cf 93       	push	r28
+ 41e:	df 93       	push	r29
+ 420:	cd b7       	in	r28, 0x3d	; 61
+ 422:	de b7       	in	r29, 0x3e	; 62
+    // Clear count register
+    TCC1.CNT = 0;
+ 424:	80 e4       	ldi	r24, 0x40	; 64
+ 426:	98 e0       	ldi	r25, 0x08	; 8
+ 428:	fc 01       	movw	r30, r24
+ 42a:	10 a2       	std	Z+32, r1	; 0x20
+ 42c:	11 a2       	std	Z+33, r1	; 0x21
+    
+    TCC1.PER = 10000;
+ 42e:	80 e4       	ldi	r24, 0x40	; 64
+ 430:	98 e0       	ldi	r25, 0x08	; 8
+ 432:	20 e1       	ldi	r18, 0x10	; 16
+ 434:	37 e2       	ldi	r19, 0x27	; 39
+ 436:	fc 01       	movw	r30, r24
+ 438:	26 a3       	std	Z+38, r18	; 0x26
+ 43a:	37 a3       	std	Z+39, r19	; 0x27
+    
+    // Enable overflow interrupt
+    TCC1.INTCTRLA = TC_OVFINTLVL_LO_gc;
+ 43c:	80 e4       	ldi	r24, 0x40	; 64
+ 43e:	98 e0       	ldi	r25, 0x08	; 8
+ 440:	21 e0       	ldi	r18, 0x01	; 1
+ 442:	fc 01       	movw	r30, r24
+ 444:	26 83       	std	Z+6, r18	; 0x06
+    
+    // Start with timer off
+    TCC1.CTRLA = TC_CLKSEL_OFF_gc;
+ 446:	80 e4       	ldi	r24, 0x40	; 64
+ 448:	98 e0       	ldi	r25, 0x08	; 8
+ 44a:	fc 01       	movw	r30, r24
+ 44c:	10 82       	st	Z, r1
+    
+    // Clear any pending overflow flag
+    TCC1.INTFLAGS = TC1_OVFIF_bm;
+ 44e:	80 e4       	ldi	r24, 0x40	; 64
+ 450:	98 e0       	ldi	r25, 0x08	; 8
+ 452:	21 e0       	ldi	r18, 0x01	; 1
+ 454:	fc 01       	movw	r30, r24
+ 456:	24 87       	std	Z+12, r18	; 0x0c
+}
+ 458:	00 00       	nop
+ 45a:	df 91       	pop	r29
+ 45c:	cf 91       	pop	r28
+ 45e:	08 95       	ret
+
+00000460 <event_init>:
+
+void event_init(void) {
+ 460:	cf 93       	push	r28
+ 462:	df 93       	push	r29
+ 464:	cd b7       	in	r28, 0x3d	; 61
+ 466:	de b7       	in	r29, 0x3e	; 62
+    // Configure Event Channel 0 to use TCC0 overflow as event source
+    EVSYS.CH0MUX = EVSYS_CHMUX_TCC0_OVF_gc;
+ 468:	80 e8       	ldi	r24, 0x80	; 128
+ 46a:	91 e0       	ldi	r25, 0x01	; 1
+ 46c:	20 ec       	ldi	r18, 0xC0	; 192
+ 46e:	fc 01       	movw	r30, r24
+ 470:	20 83       	st	Z, r18
+}
+ 472:	00 00       	nop
+ 474:	df 91       	pop	r29
+ 476:	cf 91       	pop	r28
+ 478:	08 95       	ret
+
+0000047a <dma_init>:
+
+void dma_init(void) {
+ 47a:	cf 93       	push	r28
+ 47c:	df 93       	push	r29
+ 47e:	cd b7       	in	r28, 0x3d	; 61
+ 480:	de b7       	in	r29, 0x3e	; 62
+    // Reset entire DMA peripheral
+    DMA.CTRL |= DMA_RESET_bm;
+ 482:	80 e0       	ldi	r24, 0x00	; 0
+ 484:	91 e0       	ldi	r25, 0x01	; 1
+ 486:	20 e0       	ldi	r18, 0x00	; 0
+ 488:	31 e0       	ldi	r19, 0x01	; 1
+ 48a:	f9 01       	movw	r30, r18
+ 48c:	20 81       	ld	r18, Z
+ 48e:	20 64       	ori	r18, 0x40	; 64
+ 490:	fc 01       	movw	r30, r24
+ 492:	20 83       	st	Z, r18
+    
+    // Configure DMA for 2-byte bursts
+    DMA.CH0.CTRLA = DMA_CH_SINGLE_bm | DMA_CH_BURSTLEN_2BYTE_gc | DMA_CH_REPEAT_bm;
+ 494:	80 e0       	ldi	r24, 0x00	; 0
+ 496:	91 e0       	ldi	r25, 0x01	; 1
+ 498:	25 e2       	ldi	r18, 0x25	; 37
+ 49a:	fc 01       	movw	r30, r24
+ 49c:	20 8b       	std	Z+16, r18	; 0x10
+    
+    // Configure address control
+    DMA.CH0.ADDRCTRL = DMA_CH_SRCRELOAD_BLOCK_gc | DMA_CH_SRCDIR_INC_gc | 
+ 49e:	80 e0       	ldi	r24, 0x00	; 0
+ 4a0:	91 e0       	ldi	r25, 0x01	; 1
+ 4a2:	29 e5       	ldi	r18, 0x59	; 89
+ 4a4:	fc 01       	movw	r30, r24
+ 4a6:	22 8b       	std	Z+18, r18	; 0x12
+                      DMA_CH_DESTRELOAD_BURST_gc | DMA_CH_DESTDIR_INC_gc;
+    
+    // Set trigger source to DAC channel 1
+    DMA.CH0.TRIGSRC = DMA_CH_TRIGSRC_DACA_CH1_gc;
+ 4a8:	80 e0       	ldi	r24, 0x00	; 0
+ 4aa:	91 e0       	ldi	r25, 0x01	; 1
+ 4ac:	26 e1       	ldi	r18, 0x16	; 22
+ 4ae:	fc 01       	movw	r30, r24
+ 4b0:	23 8b       	std	Z+19, r18	; 0x13
+    
+    // Set transfer count (256 16-bit values = 512 bytes)
+    DMA.CH0.TRFCNT = (uint16_t)(sizeof(sine));
+ 4b2:	80 e0       	ldi	r24, 0x00	; 0
+ 4b4:	91 e0       	ldi	r25, 0x01	; 1
+ 4b6:	20 e0       	ldi	r18, 0x00	; 0
+ 4b8:	32 e0       	ldi	r19, 0x02	; 2
+ 4ba:	fc 01       	movw	r30, r24
+ 4bc:	24 8b       	std	Z+20, r18	; 0x14
+ 4be:	35 8b       	std	Z+21, r19	; 0x15
+    
+    // Source address: sine table
+    DMA.CH0.SRCADDR0 = (uint8_t)((uintptr_t)sine);
+ 4c0:	80 e0       	ldi	r24, 0x00	; 0
+ 4c2:	91 e0       	ldi	r25, 0x01	; 1
+ 4c4:	21 e0       	ldi	r18, 0x01	; 1
+ 4c6:	34 e2       	ldi	r19, 0x24	; 36
+ 4c8:	fc 01       	movw	r30, r24
+ 4ca:	20 8f       	std	Z+24, r18	; 0x18
+    DMA.CH0.SRCADDR1 = (uint8_t)(((uintptr_t)sine) >> 8);
+ 4cc:	80 e0       	ldi	r24, 0x00	; 0
+ 4ce:	91 e0       	ldi	r25, 0x01	; 1
+ 4d0:	21 e0       	ldi	r18, 0x01	; 1
+ 4d2:	34 e2       	ldi	r19, 0x24	; 36
+ 4d4:	23 2f       	mov	r18, r19
+ 4d6:	33 27       	eor	r19, r19
+ 4d8:	fc 01       	movw	r30, r24
+ 4da:	21 8f       	std	Z+25, r18	; 0x19
+    DMA.CH0.SRCADDR2 = (uint8_t)(((uint32_t)((uintptr_t)sine)) >> 16);
+ 4dc:	20 e0       	ldi	r18, 0x00	; 0
+ 4de:	31 e0       	ldi	r19, 0x01	; 1
+ 4e0:	81 e0       	ldi	r24, 0x01	; 1
+ 4e2:	94 e2       	ldi	r25, 0x24	; 36
+ 4e4:	cc 01       	movw	r24, r24
+ 4e6:	a0 e0       	ldi	r26, 0x00	; 0
+ 4e8:	b0 e0       	ldi	r27, 0x00	; 0
+ 4ea:	cd 01       	movw	r24, r26
+ 4ec:	aa 27       	eor	r26, r26
+ 4ee:	bb 27       	eor	r27, r27
+ 4f0:	f9 01       	movw	r30, r18
+ 4f2:	82 8f       	std	Z+26, r24	; 0x1a
+    
+    // Destination address: DAC channel 1 data register
+    DMA.CH0.DESTADDR0 = (uint8_t)((uintptr_t)&DACA.CH1DATA);
+ 4f4:	80 e0       	ldi	r24, 0x00	; 0
+ 4f6:	91 e0       	ldi	r25, 0x01	; 1
+ 4f8:	2a e1       	ldi	r18, 0x1A	; 26
+ 4fa:	fc 01       	movw	r30, r24
+ 4fc:	24 8f       	std	Z+28, r18	; 0x1c
+    DMA.CH0.DESTADDR1 = (uint8_t)(((uintptr_t)&DACA.CH1DATA) >> 8);
+ 4fe:	80 e0       	ldi	r24, 0x00	; 0
+ 500:	91 e0       	ldi	r25, 0x01	; 1
+ 502:	23 e0       	ldi	r18, 0x03	; 3
+ 504:	fc 01       	movw	r30, r24
+ 506:	25 8f       	std	Z+29, r18	; 0x1d
+    DMA.CH0.DESTADDR2 = (uint8_t)(((uint32_t)((uintptr_t)&DACA.CH1DATA)) >> 16);
+ 508:	80 e0       	ldi	r24, 0x00	; 0
+ 50a:	91 e0       	ldi	r25, 0x01	; 1
+ 50c:	fc 01       	movw	r30, r24
+ 50e:	16 8e       	std	Z+30, r1	; 0x1e
+    
+    // Enable DMA channel 0
+    DMA.CH0.CTRLA |= DMA_CH_ENABLE_bm;
+ 510:	80 e0       	ldi	r24, 0x00	; 0
+ 512:	91 e0       	ldi	r25, 0x01	; 1
+ 514:	20 e0       	ldi	r18, 0x00	; 0
+ 516:	31 e0       	ldi	r19, 0x01	; 1
+ 518:	f9 01       	movw	r30, r18
+ 51a:	20 89       	ldd	r18, Z+16	; 0x10
+ 51c:	20 68       	ori	r18, 0x80	; 128
+ 51e:	fc 01       	movw	r30, r24
+ 520:	20 8b       	std	Z+16, r18	; 0x10
+    
+    // Enable DMA controller
+    DMA.CTRL |= DMA_ENABLE_bm;
+ 522:	80 e0       	ldi	r24, 0x00	; 0
+ 524:	91 e0       	ldi	r25, 0x01	; 1
+ 526:	20 e0       	ldi	r18, 0x00	; 0
+ 528:	31 e0       	ldi	r19, 0x01	; 1
+ 52a:	f9 01       	movw	r30, r18
+ 52c:	20 81       	ld	r18, Z
+ 52e:	20 68       	ori	r18, 0x80	; 128
+ 530:	fc 01       	movw	r30, r24
+ 532:	20 83       	st	Z, r18
+}
+ 534:	00 00       	nop
+ 536:	df 91       	pop	r29
+ 538:	cf 91       	pop	r28
+ 53a:	08 95       	ret
+
+0000053c <pin_setup>:
+
+void pin_setup(void){
+ 53c:	cf 93       	push	r28
+ 53e:	df 93       	push	r29
+ 540:	cd b7       	in	r28, 0x3d	; 61
+ 542:	de b7       	in	r29, 0x3e	; 62
+    // Set up the shutdown pin for the audio amplifier - PC7
+    // Drive shutdown pin high to prevent shutdown
+    PORTC.OUTSET = PIN7_bm;
+ 544:	80 e4       	ldi	r24, 0x40	; 64
+ 546:	96 e0       	ldi	r25, 0x06	; 6
+ 548:	20 e8       	ldi	r18, 0x80	; 128
+ 54a:	fc 01       	movw	r30, r24
+ 54c:	25 83       	std	Z+5, r18	; 0x05
+    PORTC.DIRSET = PIN7_bm;
+ 54e:	80 e4       	ldi	r24, 0x40	; 64
+ 550:	96 e0       	ldi	r25, 0x06	; 6
+ 552:	20 e8       	ldi	r18, 0x80	; 128
+ 554:	fc 01       	movw	r30, r24
+ 556:	21 83       	std	Z+1, r18	; 0x01
+    
+    // Make speaker pin an output
+    PORTA.OUTSET = PIN3_bm;
+ 558:	80 e0       	ldi	r24, 0x00	; 0
+ 55a:	96 e0       	ldi	r25, 0x06	; 6
+ 55c:	28 e0       	ldi	r18, 0x08	; 8
+ 55e:	fc 01       	movw	r30, r24
+ 560:	25 83       	std	Z+5, r18	; 0x05
+    PORTA.DIRSET = PIN3_bm;
+ 562:	80 e0       	ldi	r24, 0x00	; 0
+ 564:	96 e0       	ldi	r25, 0x06	; 6
+ 566:	28 e0       	ldi	r18, 0x08	; 8
+ 568:	fc 01       	movw	r30, r24
+ 56a:	21 83       	std	Z+1, r18	; 0x01
+}
+ 56c:	00 00       	nop
+ 56e:	df 91       	pop	r29
+ 570:	cf 91       	pop	r28
+ 572:	08 95       	ret
+
+00000574 <usartd0_init>:
+
+void usartd0_init(void)
+{
+ 574:	cf 93       	push	r28
+ 576:	df 93       	push	r29
+ 578:	cd b7       	in	r28, 0x3d	; 61
+ 57a:	de b7       	in	r29, 0x3e	; 62
+    #define BSEL     (4)
+    #define BSCALE   (2)
+    /* Configure relevant TxD and RxD pins. */
+    PORTD.OUTSET = PIN3_bm;
+ 57c:	80 e6       	ldi	r24, 0x60	; 96
+ 57e:	96 e0       	ldi	r25, 0x06	; 6
+ 580:	28 e0       	ldi	r18, 0x08	; 8
+ 582:	fc 01       	movw	r30, r24
+ 584:	25 83       	std	Z+5, r18	; 0x05
+    PORTD.DIRSET = PIN3_bm;
+ 586:	80 e6       	ldi	r24, 0x60	; 96
+ 588:	96 e0       	ldi	r25, 0x06	; 6
+ 58a:	28 e0       	ldi	r18, 0x08	; 8
+ 58c:	fc 01       	movw	r30, r24
+ 58e:	21 83       	std	Z+1, r18	; 0x01
+    PORTD.DIRCLR = PIN2_bm;
+ 590:	80 e6       	ldi	r24, 0x60	; 96
+ 592:	96 e0       	ldi	r25, 0x06	; 6
+ 594:	24 e0       	ldi	r18, 0x04	; 4
+ 596:	fc 01       	movw	r30, r24
+ 598:	22 83       	std	Z+2, r18	; 0x02
+    /* Configure baud rate. */
+    USARTD0.BAUDCTRLA = (uint8_t)BSEL;
+ 59a:	80 ea       	ldi	r24, 0xA0	; 160
+ 59c:	99 e0       	ldi	r25, 0x09	; 9
+ 59e:	24 e0       	ldi	r18, 0x04	; 4
+ 5a0:	fc 01       	movw	r30, r24
+ 5a2:	26 83       	std	Z+6, r18	; 0x06
+    USARTD0.BAUDCTRLB = (uint8_t)((BSCALE << 4)|(BSEL >> 8));
+ 5a4:	80 ea       	ldi	r24, 0xA0	; 160
+ 5a6:	99 e0       	ldi	r25, 0x09	; 9
+ 5a8:	20 e2       	ldi	r18, 0x20	; 32
+ 5aa:	fc 01       	movw	r30, r24
+ 5ac:	27 83       	std	Z+7, r18	; 0x07
+    /* Configure remainder of serial protocol. */
+    USARTD0.CTRLC = (USART_CMODE_ASYNCHRONOUS_gc |
+ 5ae:	80 ea       	ldi	r24, 0xA0	; 160
+ 5b0:	99 e0       	ldi	r25, 0x09	; 9
+ 5b2:	23 e3       	ldi	r18, 0x33	; 51
+ 5b4:	fc 01       	movw	r30, r24
+ 5b6:	25 83       	std	Z+5, r18	; 0x05
+    USART_PMODE_ODD_gc       |
+    USART_CHSIZE_8BIT_gc)       &
+    ~USART_SBMODE_bm;
+    /* Enable receiver and/or transmitter systems. */
+    USARTD0.CTRLB = USART_RXEN_bm | USART_TXEN_bm;
+ 5b8:	80 ea       	ldi	r24, 0xA0	; 160
+ 5ba:	99 e0       	ldi	r25, 0x09	; 9
+ 5bc:	28 e1       	ldi	r18, 0x18	; 24
+ 5be:	fc 01       	movw	r30, r24
+ 5c0:	24 83       	std	Z+4, r18	; 0x04
+    
+    /* Enable USART receive interrupt */
+    USARTD0.CTRLA = USART_RXCINTLVL_LO_gc;
+ 5c2:	80 ea       	ldi	r24, 0xA0	; 160
+ 5c4:	99 e0       	ldi	r25, 0x09	; 9
+ 5c6:	20 e1       	ldi	r18, 0x10	; 16
+ 5c8:	fc 01       	movw	r30, r24
+ 5ca:	23 83       	std	Z+3, r18	; 0x03
+}
+ 5cc:	00 00       	nop
+ 5ce:	df 91       	pop	r29
+ 5d0:	cf 91       	pop	r28
+ 5d2:	08 95       	ret
+
+000005d4 <__vector_20>:
+
+// ISR for Timer/Counter 1 Overflow - handles stopping the tone after 0.5 seconds
+ISR(TCC1_OVF_vect)
+{
+ 5d4:	1f 92       	push	r1
+ 5d6:	0f 92       	push	r0
+ 5d8:	00 90 3f 00 	lds	r0, 0x003F	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 5dc:	0f 92       	push	r0
+ 5de:	11 24       	eor	r1, r1
+ 5e0:	00 90 38 00 	lds	r0, 0x0038	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 5e4:	0f 92       	push	r0
+ 5e6:	10 92 38 00 	sts	0x0038, r1	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 5ea:	00 90 3a 00 	lds	r0, 0x003A	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 5ee:	0f 92       	push	r0
+ 5f0:	10 92 3a 00 	sts	0x003A, r1	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 5f4:	00 90 3b 00 	lds	r0, 0x003B	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 5f8:	0f 92       	push	r0
+ 5fa:	10 92 3b 00 	sts	0x003B, r1	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 5fe:	2f 93       	push	r18
+ 600:	8f 93       	push	r24
+ 602:	9f 93       	push	r25
+ 604:	ef 93       	push	r30
+ 606:	ff 93       	push	r31
+ 608:	cf 93       	push	r28
+ 60a:	df 93       	push	r29
+ 60c:	cd b7       	in	r28, 0x3d	; 61
+ 60e:	de b7       	in	r29, 0x3e	; 62
+    // Stop both timers
+    TCC1.CTRLA = TC_CLKSEL_OFF_gc;
+ 610:	80 e4       	ldi	r24, 0x40	; 64
+ 612:	98 e0       	ldi	r25, 0x08	; 8
+ 614:	fc 01       	movw	r30, r24
+ 616:	10 82       	st	Z, r1
+    TCC0.CTRLA = TC_CLKSEL_OFF_gc;
+ 618:	80 e0       	ldi	r24, 0x00	; 0
+ 61a:	98 e0       	ldi	r25, 0x08	; 8
+ 61c:	fc 01       	movw	r30, r24
+ 61e:	10 82       	st	Z, r1
+    
+    // Reset timer counter
+    TCC1.CNT = 0;
+ 620:	80 e4       	ldi	r24, 0x40	; 64
+ 622:	98 e0       	ldi	r25, 0x08	; 8
+ 624:	fc 01       	movw	r30, r24
+ 626:	10 a2       	std	Z+32, r1	; 0x20
+ 628:	11 a2       	std	Z+33, r1	; 0x21
+    
+    // Clear the interrupt flag - this is crucial!
+    TCC1.INTFLAGS = TC1_OVFIF_bm;
+ 62a:	80 e4       	ldi	r24, 0x40	; 64
+ 62c:	98 e0       	ldi	r25, 0x08	; 8
+ 62e:	21 e0       	ldi	r18, 0x01	; 1
+ 630:	fc 01       	movw	r30, r24
+ 632:	24 87       	std	Z+12, r18	; 0x0c
+}
+ 634:	00 00       	nop
+ 636:	df 91       	pop	r29
+ 638:	cf 91       	pop	r28
+ 63a:	ff 91       	pop	r31
+ 63c:	ef 91       	pop	r30
+ 63e:	9f 91       	pop	r25
+ 640:	8f 91       	pop	r24
+ 642:	2f 91       	pop	r18
+ 644:	0f 90       	pop	r0
+ 646:	00 92 3b 00 	sts	0x003B, r0	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 64a:	0f 90       	pop	r0
+ 64c:	00 92 3a 00 	sts	0x003A, r0	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 650:	0f 90       	pop	r0
+ 652:	00 92 38 00 	sts	0x0038, r0	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 656:	0f 90       	pop	r0
+ 658:	00 92 3f 00 	sts	0x003F, r0	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 65c:	0f 90       	pop	r0
+ 65e:	1f 90       	pop	r1
+ 660:	18 95       	reti
+
+00000662 <__vector_88>:
+
+// ISR for USART receive - handles key presses and starts playback
+ISR(USARTD0_RXC_vect)
+{
+ 662:	1f 92       	push	r1
+ 664:	0f 92       	push	r0
+ 666:	00 90 3f 00 	lds	r0, 0x003F	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 66a:	0f 92       	push	r0
+ 66c:	11 24       	eor	r1, r1
+ 66e:	00 90 38 00 	lds	r0, 0x0038	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 672:	0f 92       	push	r0
+ 674:	10 92 38 00 	sts	0x0038, r1	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 678:	00 90 39 00 	lds	r0, 0x0039	; 0x800039 <__TEXT_REGION_LENGTH__+0x7de039>
+ 67c:	0f 92       	push	r0
+ 67e:	10 92 39 00 	sts	0x0039, r1	; 0x800039 <__TEXT_REGION_LENGTH__+0x7de039>
+ 682:	00 90 3a 00 	lds	r0, 0x003A	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 686:	0f 92       	push	r0
+ 688:	10 92 3a 00 	sts	0x003A, r1	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 68c:	00 90 3b 00 	lds	r0, 0x003B	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 690:	0f 92       	push	r0
+ 692:	10 92 3b 00 	sts	0x003B, r1	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 696:	2f 93       	push	r18
+ 698:	3f 93       	push	r19
+ 69a:	4f 93       	push	r20
+ 69c:	5f 93       	push	r21
+ 69e:	6f 93       	push	r22
+ 6a0:	7f 93       	push	r23
+ 6a2:	8f 93       	push	r24
+ 6a4:	9f 93       	push	r25
+ 6a6:	af 93       	push	r26
+ 6a8:	bf 93       	push	r27
+ 6aa:	ef 93       	push	r30
+ 6ac:	ff 93       	push	r31
+ 6ae:	cf 93       	push	r28
+ 6b0:	df 93       	push	r29
+ 6b2:	1f 92       	push	r1
+ 6b4:	cd b7       	in	r28, 0x3d	; 61
+ 6b6:	de b7       	in	r29, 0x3e	; 62
+    // Read the received character
+    char received_char = USARTD0.DATA;
+ 6b8:	80 ea       	ldi	r24, 0xA0	; 160
+ 6ba:	99 e0       	ldi	r25, 0x09	; 9
+ 6bc:	fc 01       	movw	r30, r24
+ 6be:	80 81       	ld	r24, Z
+ 6c0:	89 83       	std	Y+1, r24	; 0x01
+    
+    // Echo the character back to confirm reception
+    while(!(USARTD0.STATUS & USART_DREIF_bm));
+ 6c2:	00 00       	nop
+ 6c4:	80 ea       	ldi	r24, 0xA0	; 160
+ 6c6:	99 e0       	ldi	r25, 0x09	; 9
+ 6c8:	fc 01       	movw	r30, r24
+ 6ca:	81 81       	ldd	r24, Z+1	; 0x01
+ 6cc:	88 2f       	mov	r24, r24
+ 6ce:	90 e0       	ldi	r25, 0x00	; 0
+ 6d0:	80 72       	andi	r24, 0x20	; 32
+ 6d2:	99 27       	eor	r25, r25
+ 6d4:	89 2b       	or	r24, r25
+ 6d6:	b1 f3       	breq	.-20     	; 0x6c4 <__vector_88+0x62>
+    USARTD0.DATA = received_char;
+ 6d8:	80 ea       	ldi	r24, 0xA0	; 160
+ 6da:	99 e0       	ldi	r25, 0x09	; 9
+ 6dc:	29 81       	ldd	r18, Y+1	; 0x01
+ 6de:	fc 01       	movw	r30, r24
+ 6e0:	20 83       	st	Z, r18
+    
+    // Special case for waveform toggle
+    if (received_char == 'S') {
+ 6e2:	89 81       	ldd	r24, Y+1	; 0x01
+ 6e4:	83 35       	cpi	r24, 0x53	; 83
+ 6e6:	59 f4       	brne	.+22     	; 0x6fe <__vector_88+0x9c>
+        // Toggle between waveforms
+        using_decay = !using_decay;
+ 6e8:	90 91 00 24 	lds	r25, 0x2400	; 0x802400 <__data_end>
+ 6ec:	81 e0       	ldi	r24, 0x01	; 1
+ 6ee:	99 23       	and	r25, r25
+ 6f0:	09 f0       	breq	.+2      	; 0x6f4 <__vector_88+0x92>
+ 6f2:	80 e0       	ldi	r24, 0x00	; 0
+ 6f4:	80 93 00 24 	sts	0x2400, r24	; 0x802400 <__data_end>
+        
+        // Update the waveform buffer
+        update_waveform();
+ 6f8:	0e 94 7e 01 	call	0x2fc	; 0x2fc <update_waveform>
+       
+        
+        return; // Exit ISR early
+ 6fc:	22 c1       	rjmp	.+580    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+    }
+    
+    // Stop timer
+    TCC0.CTRLA = TC_CLKSEL_OFF_gc;
+ 6fe:	80 e0       	ldi	r24, 0x00	; 0
+ 700:	98 e0       	ldi	r25, 0x08	; 8
+ 702:	fc 01       	movw	r30, r24
+ 704:	10 82       	st	Z, r1
+    TCC1.CTRLA = TC_CLKSEL_OFF_gc;
+ 706:	80 e4       	ldi	r24, 0x40	; 64
+ 708:	98 e0       	ldi	r25, 0x08	; 8
+ 70a:	fc 01       	movw	r30, r24
+ 70c:	10 82       	st	Z, r1
+    
+    // Reset both timers 
+    TCC0.CNT = 0;
+ 70e:	80 e0       	ldi	r24, 0x00	; 0
+ 710:	98 e0       	ldi	r25, 0x08	; 8
+ 712:	fc 01       	movw	r30, r24
+ 714:	10 a2       	std	Z+32, r1	; 0x20
+ 716:	11 a2       	std	Z+33, r1	; 0x21
+    TCC1.CNT = 0;
+ 718:	80 e4       	ldi	r24, 0x40	; 64
+ 71a:	98 e0       	ldi	r25, 0x08	; 8
+ 71c:	fc 01       	movw	r30, r24
+ 71e:	10 a2       	std	Z+32, r1	; 0x20
+ 720:	11 a2       	std	Z+33, r1	; 0x21
+    
+    // Clear any pending interrupt flags
+    TCC1.INTFLAGS = TC1_OVFIF_bm;
+ 722:	80 e4       	ldi	r24, 0x40	; 64
+ 724:	98 e0       	ldi	r25, 0x08	; 8
+ 726:	21 e0       	ldi	r18, 0x01	; 1
+ 728:	fc 01       	movw	r30, r24
+ 72a:	24 87       	std	Z+12, r18	; 0x0c
+    
+    // Process command based on the received character
+    switch(received_char) {
+ 72c:	89 81       	ldd	r24, Y+1	; 0x01
+ 72e:	88 2f       	mov	r24, r24
+ 730:	90 e0       	ldi	r25, 0x00	; 0
+ 732:	09 2e       	mov	r0, r25
+ 734:	00 0c       	add	r0, r0
+ 736:	aa 0b       	sbc	r26, r26
+ 738:	bb 0b       	sbc	r27, r27
+ 73a:	44 e3       	ldi	r20, 0x34	; 52
+ 73c:	50 e0       	ldi	r21, 0x00	; 0
+ 73e:	25 e2       	ldi	r18, 0x25	; 37
+ 740:	30 e0       	ldi	r19, 0x00	; 0
+ 742:	84 1b       	sub	r24, r20
+ 744:	95 0b       	sbc	r25, r21
+ 746:	28 17       	cp	r18, r24
+ 748:	39 07       	cpc	r19, r25
+ 74a:	08 f4       	brcc	.+2      	; 0x74e <__vector_88+0xec>
+ 74c:	f1 c0       	rjmp	.+482    	; 0x930 <__EEPROM_REGION_LENGTH__+0x130>
+ 74e:	fc 01       	movw	r30, r24
+ 750:	88 27       	eor	r24, r24
+ 752:	e2 50       	subi	r30, 0x02	; 2
+ 754:	ff 4f       	sbci	r31, 0xFF	; 255
+ 756:	8f 4f       	sbci	r24, 0xFF	; 255
+ 758:	0c 94 c2 04 	jmp	0x984	; 0x984 <__tablejump2__>
+        case 'E':  // C6
+            TCC0.PER = 121;
+ 75c:	80 e0       	ldi	r24, 0x00	; 0
+ 75e:	98 e0       	ldi	r25, 0x08	; 8
+ 760:	29 e7       	ldi	r18, 0x79	; 121
+ 762:	30 e0       	ldi	r19, 0x00	; 0
+ 764:	fc 01       	movw	r30, r24
+ 766:	26 a3       	std	Z+38, r18	; 0x26
+ 768:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 76a:	80 e0       	ldi	r24, 0x00	; 0
+ 76c:	98 e0       	ldi	r25, 0x08	; 8
+ 76e:	21 e0       	ldi	r18, 0x01	; 1
+ 770:	fc 01       	movw	r30, r24
+ 772:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 774:	80 e4       	ldi	r24, 0x40	; 64
+ 776:	98 e0       	ldi	r25, 0x08	; 8
+ 778:	27 e0       	ldi	r18, 0x07	; 7
+ 77a:	fc 01       	movw	r30, r24
+ 77c:	20 83       	st	Z, r18
+            break;
+ 77e:	e1 c0       	rjmp	.+450    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case '4':  // C#6/Db6
+            TCC0.PER = 115;
+ 780:	80 e0       	ldi	r24, 0x00	; 0
+ 782:	98 e0       	ldi	r25, 0x08	; 8
+ 784:	23 e7       	ldi	r18, 0x73	; 115
+ 786:	30 e0       	ldi	r19, 0x00	; 0
+ 788:	fc 01       	movw	r30, r24
+ 78a:	26 a3       	std	Z+38, r18	; 0x26
+ 78c:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 78e:	80 e0       	ldi	r24, 0x00	; 0
+ 790:	98 e0       	ldi	r25, 0x08	; 8
+ 792:	21 e0       	ldi	r18, 0x01	; 1
+ 794:	fc 01       	movw	r30, r24
+ 796:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 798:	80 e4       	ldi	r24, 0x40	; 64
+ 79a:	98 e0       	ldi	r25, 0x08	; 8
+ 79c:	27 e0       	ldi	r18, 0x07	; 7
+ 79e:	fc 01       	movw	r30, r24
+ 7a0:	20 83       	st	Z, r18
+            break;
+ 7a2:	cf c0       	rjmp	.+414    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case 'R':  // D6
+            TCC0.PER = 108;
+ 7a4:	80 e0       	ldi	r24, 0x00	; 0
+ 7a6:	98 e0       	ldi	r25, 0x08	; 8
+ 7a8:	2c e6       	ldi	r18, 0x6C	; 108
+ 7aa:	30 e0       	ldi	r19, 0x00	; 0
+ 7ac:	fc 01       	movw	r30, r24
+ 7ae:	26 a3       	std	Z+38, r18	; 0x26
+ 7b0:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 7b2:	80 e0       	ldi	r24, 0x00	; 0
+ 7b4:	98 e0       	ldi	r25, 0x08	; 8
+ 7b6:	21 e0       	ldi	r18, 0x01	; 1
+ 7b8:	fc 01       	movw	r30, r24
+ 7ba:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 7bc:	80 e4       	ldi	r24, 0x40	; 64
+ 7be:	98 e0       	ldi	r25, 0x08	; 8
+ 7c0:	27 e0       	ldi	r18, 0x07	; 7
+ 7c2:	fc 01       	movw	r30, r24
+ 7c4:	20 83       	st	Z, r18
+            break;
+ 7c6:	bd c0       	rjmp	.+378    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case '5':  // D#6/Eb6
+            TCC0.PER = 99;
+ 7c8:	80 e0       	ldi	r24, 0x00	; 0
+ 7ca:	98 e0       	ldi	r25, 0x08	; 8
+ 7cc:	23 e6       	ldi	r18, 0x63	; 99
+ 7ce:	30 e0       	ldi	r19, 0x00	; 0
+ 7d0:	fc 01       	movw	r30, r24
+ 7d2:	26 a3       	std	Z+38, r18	; 0x26
+ 7d4:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 7d6:	80 e0       	ldi	r24, 0x00	; 0
+ 7d8:	98 e0       	ldi	r25, 0x08	; 8
+ 7da:	21 e0       	ldi	r18, 0x01	; 1
+ 7dc:	fc 01       	movw	r30, r24
+ 7de:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 7e0:	80 e4       	ldi	r24, 0x40	; 64
+ 7e2:	98 e0       	ldi	r25, 0x08	; 8
+ 7e4:	27 e0       	ldi	r18, 0x07	; 7
+ 7e6:	fc 01       	movw	r30, r24
+ 7e8:	20 83       	st	Z, r18
+            break;
+ 7ea:	ab c0       	rjmp	.+342    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case 'T':  // E6
+            TCC0.PER = 96;
+ 7ec:	80 e0       	ldi	r24, 0x00	; 0
+ 7ee:	98 e0       	ldi	r25, 0x08	; 8
+ 7f0:	20 e6       	ldi	r18, 0x60	; 96
+ 7f2:	30 e0       	ldi	r19, 0x00	; 0
+ 7f4:	fc 01       	movw	r30, r24
+ 7f6:	26 a3       	std	Z+38, r18	; 0x26
+ 7f8:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 7fa:	80 e0       	ldi	r24, 0x00	; 0
+ 7fc:	98 e0       	ldi	r25, 0x08	; 8
+ 7fe:	21 e0       	ldi	r18, 0x01	; 1
+ 800:	fc 01       	movw	r30, r24
+ 802:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 804:	80 e4       	ldi	r24, 0x40	; 64
+ 806:	98 e0       	ldi	r25, 0x08	; 8
+ 808:	27 e0       	ldi	r18, 0x07	; 7
+ 80a:	fc 01       	movw	r30, r24
+ 80c:	20 83       	st	Z, r18
+            break;
+ 80e:	99 c0       	rjmp	.+306    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case 'Y':  // F6
+            TCC0.PER = 90;
+ 810:	80 e0       	ldi	r24, 0x00	; 0
+ 812:	98 e0       	ldi	r25, 0x08	; 8
+ 814:	2a e5       	ldi	r18, 0x5A	; 90
+ 816:	30 e0       	ldi	r19, 0x00	; 0
+ 818:	fc 01       	movw	r30, r24
+ 81a:	26 a3       	std	Z+38, r18	; 0x26
+ 81c:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 81e:	80 e0       	ldi	r24, 0x00	; 0
+ 820:	98 e0       	ldi	r25, 0x08	; 8
+ 822:	21 e0       	ldi	r18, 0x01	; 1
+ 824:	fc 01       	movw	r30, r24
+ 826:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 828:	80 e4       	ldi	r24, 0x40	; 64
+ 82a:	98 e0       	ldi	r25, 0x08	; 8
+ 82c:	27 e0       	ldi	r18, 0x07	; 7
+ 82e:	fc 01       	movw	r30, r24
+ 830:	20 83       	st	Z, r18
+            break;
+ 832:	87 c0       	rjmp	.+270    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case '7':  // F#6/Gb6
+            TCC0.PER = 87;
+ 834:	80 e0       	ldi	r24, 0x00	; 0
+ 836:	98 e0       	ldi	r25, 0x08	; 8
+ 838:	27 e5       	ldi	r18, 0x57	; 87
+ 83a:	30 e0       	ldi	r19, 0x00	; 0
+ 83c:	fc 01       	movw	r30, r24
+ 83e:	26 a3       	std	Z+38, r18	; 0x26
+ 840:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 842:	80 e0       	ldi	r24, 0x00	; 0
+ 844:	98 e0       	ldi	r25, 0x08	; 8
+ 846:	21 e0       	ldi	r18, 0x01	; 1
+ 848:	fc 01       	movw	r30, r24
+ 84a:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 84c:	80 e4       	ldi	r24, 0x40	; 64
+ 84e:	98 e0       	ldi	r25, 0x08	; 8
+ 850:	27 e0       	ldi	r18, 0x07	; 7
+ 852:	fc 01       	movw	r30, r24
+ 854:	20 83       	st	Z, r18
+            break;
+ 856:	75 c0       	rjmp	.+234    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case 'U':  // G6
+            TCC0.PER = 81;
+ 858:	80 e0       	ldi	r24, 0x00	; 0
+ 85a:	98 e0       	ldi	r25, 0x08	; 8
+ 85c:	21 e5       	ldi	r18, 0x51	; 81
+ 85e:	30 e0       	ldi	r19, 0x00	; 0
+ 860:	fc 01       	movw	r30, r24
+ 862:	26 a3       	std	Z+38, r18	; 0x26
+ 864:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 866:	80 e0       	ldi	r24, 0x00	; 0
+ 868:	98 e0       	ldi	r25, 0x08	; 8
+ 86a:	21 e0       	ldi	r18, 0x01	; 1
+ 86c:	fc 01       	movw	r30, r24
+ 86e:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 870:	80 e4       	ldi	r24, 0x40	; 64
+ 872:	98 e0       	ldi	r25, 0x08	; 8
+ 874:	27 e0       	ldi	r18, 0x07	; 7
+ 876:	fc 01       	movw	r30, r24
+ 878:	20 83       	st	Z, r18
+            break;
+ 87a:	63 c0       	rjmp	.+198    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case '8':  // G#6/Ab6
+            TCC0.PER = 76;
+ 87c:	80 e0       	ldi	r24, 0x00	; 0
+ 87e:	98 e0       	ldi	r25, 0x08	; 8
+ 880:	2c e4       	ldi	r18, 0x4C	; 76
+ 882:	30 e0       	ldi	r19, 0x00	; 0
+ 884:	fc 01       	movw	r30, r24
+ 886:	26 a3       	std	Z+38, r18	; 0x26
+ 888:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 88a:	80 e0       	ldi	r24, 0x00	; 0
+ 88c:	98 e0       	ldi	r25, 0x08	; 8
+ 88e:	21 e0       	ldi	r18, 0x01	; 1
+ 890:	fc 01       	movw	r30, r24
+ 892:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 894:	80 e4       	ldi	r24, 0x40	; 64
+ 896:	98 e0       	ldi	r25, 0x08	; 8
+ 898:	27 e0       	ldi	r18, 0x07	; 7
+ 89a:	fc 01       	movw	r30, r24
+ 89c:	20 83       	st	Z, r18
+            break;
+ 89e:	51 c0       	rjmp	.+162    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case 'I':  // A6
+            TCC0.PER = 71;
+ 8a0:	80 e0       	ldi	r24, 0x00	; 0
+ 8a2:	98 e0       	ldi	r25, 0x08	; 8
+ 8a4:	27 e4       	ldi	r18, 0x47	; 71
+ 8a6:	30 e0       	ldi	r19, 0x00	; 0
+ 8a8:	fc 01       	movw	r30, r24
+ 8aa:	26 a3       	std	Z+38, r18	; 0x26
+ 8ac:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 8ae:	80 e0       	ldi	r24, 0x00	; 0
+ 8b0:	98 e0       	ldi	r25, 0x08	; 8
+ 8b2:	21 e0       	ldi	r18, 0x01	; 1
+ 8b4:	fc 01       	movw	r30, r24
+ 8b6:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 8b8:	80 e4       	ldi	r24, 0x40	; 64
+ 8ba:	98 e0       	ldi	r25, 0x08	; 8
+ 8bc:	27 e0       	ldi	r18, 0x07	; 7
+ 8be:	fc 01       	movw	r30, r24
+ 8c0:	20 83       	st	Z, r18
+            break;
+ 8c2:	3f c0       	rjmp	.+126    	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case '9':  // A#6/Bb6
+            TCC0.PER = 67;
+ 8c4:	80 e0       	ldi	r24, 0x00	; 0
+ 8c6:	98 e0       	ldi	r25, 0x08	; 8
+ 8c8:	23 e4       	ldi	r18, 0x43	; 67
+ 8ca:	30 e0       	ldi	r19, 0x00	; 0
+ 8cc:	fc 01       	movw	r30, r24
+ 8ce:	26 a3       	std	Z+38, r18	; 0x26
+ 8d0:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 8d2:	80 e0       	ldi	r24, 0x00	; 0
+ 8d4:	98 e0       	ldi	r25, 0x08	; 8
+ 8d6:	21 e0       	ldi	r18, 0x01	; 1
+ 8d8:	fc 01       	movw	r30, r24
+ 8da:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 8dc:	80 e4       	ldi	r24, 0x40	; 64
+ 8de:	98 e0       	ldi	r25, 0x08	; 8
+ 8e0:	27 e0       	ldi	r18, 0x07	; 7
+ 8e2:	fc 01       	movw	r30, r24
+ 8e4:	20 83       	st	Z, r18
+            break;
+ 8e6:	2d c0       	rjmp	.+90     	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case 'O':  // B6
+            TCC0.PER = 63;
+ 8e8:	80 e0       	ldi	r24, 0x00	; 0
+ 8ea:	98 e0       	ldi	r25, 0x08	; 8
+ 8ec:	2f e3       	ldi	r18, 0x3F	; 63
+ 8ee:	30 e0       	ldi	r19, 0x00	; 0
+ 8f0:	fc 01       	movw	r30, r24
+ 8f2:	26 a3       	std	Z+38, r18	; 0x26
+ 8f4:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 8f6:	80 e0       	ldi	r24, 0x00	; 0
+ 8f8:	98 e0       	ldi	r25, 0x08	; 8
+ 8fa:	21 e0       	ldi	r18, 0x01	; 1
+ 8fc:	fc 01       	movw	r30, r24
+ 8fe:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 900:	80 e4       	ldi	r24, 0x40	; 64
+ 902:	98 e0       	ldi	r25, 0x08	; 8
+ 904:	27 e0       	ldi	r18, 0x07	; 7
+ 906:	fc 01       	movw	r30, r24
+ 908:	20 83       	st	Z, r18
+            break;
+ 90a:	1b c0       	rjmp	.+54     	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        case 'P':  // C7
+            TCC0.PER = 60;
+ 90c:	80 e0       	ldi	r24, 0x00	; 0
+ 90e:	98 e0       	ldi	r25, 0x08	; 8
+ 910:	2c e3       	ldi	r18, 0x3C	; 60
+ 912:	30 e0       	ldi	r19, 0x00	; 0
+ 914:	fc 01       	movw	r30, r24
+ 916:	26 a3       	std	Z+38, r18	; 0x26
+ 918:	37 a3       	std	Z+39, r19	; 0x27
+            TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+ 91a:	80 e0       	ldi	r24, 0x00	; 0
+ 91c:	98 e0       	ldi	r25, 0x08	; 8
+ 91e:	21 e0       	ldi	r18, 0x01	; 1
+ 920:	fc 01       	movw	r30, r24
+ 922:	20 83       	st	Z, r18
+            TCC1.CTRLA = TC_CLKSEL_DIV1024_gc;
+ 924:	80 e4       	ldi	r24, 0x40	; 64
+ 926:	98 e0       	ldi	r25, 0x08	; 8
+ 928:	27 e0       	ldi	r18, 0x07	; 7
+ 92a:	fc 01       	movw	r30, r24
+ 92c:	20 83       	st	Z, r18
+            break;
+ 92e:	09 c0       	rjmp	.+18     	; 0x942 <__EEPROM_REGION_LENGTH__+0x142>
+            
+        default:
+            // Any other character
+            TCC0.CTRLA = TC_CLKSEL_OFF_gc;
+ 930:	80 e0       	ldi	r24, 0x00	; 0
+ 932:	98 e0       	ldi	r25, 0x08	; 8
+ 934:	fc 01       	movw	r30, r24
+ 936:	10 82       	st	Z, r1
+            TCC1.CTRLA = TC_CLKSEL_OFF_gc;
+ 938:	80 e4       	ldi	r24, 0x40	; 64
+ 93a:	98 e0       	ldi	r25, 0x08	; 8
+ 93c:	fc 01       	movw	r30, r24
+ 93e:	10 82       	st	Z, r1
+            break;
+ 940:	00 00       	nop
+    }
+ 942:	0f 90       	pop	r0
+ 944:	df 91       	pop	r29
+ 946:	cf 91       	pop	r28
+ 948:	ff 91       	pop	r31
+ 94a:	ef 91       	pop	r30
+ 94c:	bf 91       	pop	r27
+ 94e:	af 91       	pop	r26
+ 950:	9f 91       	pop	r25
+ 952:	8f 91       	pop	r24
+ 954:	7f 91       	pop	r23
+ 956:	6f 91       	pop	r22
+ 958:	5f 91       	pop	r21
+ 95a:	4f 91       	pop	r20
+ 95c:	3f 91       	pop	r19
+ 95e:	2f 91       	pop	r18
+ 960:	0f 90       	pop	r0
+ 962:	00 92 3b 00 	sts	0x003B, r0	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 966:	0f 90       	pop	r0
+ 968:	00 92 3a 00 	sts	0x003A, r0	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 96c:	0f 90       	pop	r0
+ 96e:	00 92 39 00 	sts	0x0039, r0	; 0x800039 <__TEXT_REGION_LENGTH__+0x7de039>
+ 972:	0f 90       	pop	r0
+ 974:	00 92 38 00 	sts	0x0038, r0	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 978:	0f 90       	pop	r0
+ 97a:	00 92 3f 00 	sts	0x003F, r0	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 97e:	0f 90       	pop	r0
+ 980:	1f 90       	pop	r1
+ 982:	18 95       	reti
+
+00000984 <__tablejump2__>:
+ 984:	ee 0f       	add	r30, r30
+ 986:	ff 1f       	adc	r31, r31
+ 988:	88 1f       	adc	r24, r24
+ 98a:	8b bf       	out	0x3b, r24	; 59
+ 98c:	07 90       	elpm	r0, Z+
+ 98e:	f6 91       	elpm	r31, Z
+ 990:	e0 2d       	mov	r30, r0
+ 992:	1b be       	out	0x3b, r1	; 59
+ 994:	19 94       	eijmp
+
+00000996 <_exit>:
+ 996:	f8 94       	cli
+
+00000998 <__stop_program>:
+ 998:	ff cf       	rjmp	.-2      	; 0x998 <__stop_program>

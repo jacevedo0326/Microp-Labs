@@ -1,0 +1,41 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATxmega128A1U"</DEVICE>
+ <WORKING_DIR>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128A1Udef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128a1udef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Debug\Lab2.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Lab2.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Lab2.map</FILE>
+  <FILE>Lab2.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <ANIMATION><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>44</LINE></ANIMATION>
+  <MAIN><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>53</LINE></MAIN>
+  <IO_INIT><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>159</LINE></IO_INIT>
+  <TC_INIT><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>176</LINE></TC_INIT>
+  <EDIT><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>64</LINE></EDIT>
+  <CLEAR_LOOP><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>74</LINE></CLEAR_LOOP>
+  <EDIT_LOOP><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>85</LINE></EDIT_LOOP>
+  <PLAY><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>127</LINE></PLAY>
+  <Debounce1><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>101</LINE></Debounce1>
+  <STORE_FRAME_SWITCH_RELEASE_WAIT_LOOP><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>120</LINE></STORE_FRAME_SWITCH_RELEASE_WAIT_LOOP>
+  <PLAY_LOOP><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>132</LINE></PLAY_LOOP>
+  <RESET_Y><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>197</LINE></RESET_Y>
+  <WAIT><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>148</LINE></WAIT>
+  <DONE><FILE>C:\Users\Joshua\Dev\microP\Lab2\Lab2\Lab2\Lab2_4.asm</FILE><LINE>203</LINE></DONE>
+ </LABELS>
+</ASSEMBLER_INFO>

@@ -1,0 +1,36 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATxmega128A1U"</DEVICE>
+ <WORKING_DIR>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128A1Udef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128a1udef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\Debug\Homework2.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Homework2.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Homework2.map</FILE>
+  <FILE>Homework2.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <current_state><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>45</LINE></current_state>
+  <MAIN><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>64</LINE></MAIN>
+  <PORTF_INT0_ISR><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>87</LINE></PORTF_INT0_ISR>
+  <PORTF_INT1_ISR><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>120</LINE></PORTF_INT1_ISR>
+  <PORTE_INT0_ISR><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>153</LINE></PORTE_INT0_ISR>
+  <INIT_PORTS><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>185</LINE></INIT_PORTS>
+  <INIT_INTERRUPTS><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>213</LINE></INIT_INTERRUPTS>
+  <INIT_TIMER><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>247</LINE></INIT_TIMER>
+  <MAIN_LOOP><FILE>C:\Users\Joshua\Dev\microP\Lab2\Homework2\Homework2\main.asm</FILE><LINE>83</LINE></MAIN_LOOP>
+ </LABELS>
+</ASSEMBLER_INFO>

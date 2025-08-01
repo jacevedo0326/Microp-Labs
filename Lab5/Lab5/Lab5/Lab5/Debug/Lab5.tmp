@@ -1,0 +1,36 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATxmega128A1U"</DEVICE>
+ <WORKING_DIR>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128A1Udef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128a1udef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Debug\Lab5.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Lab5.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Lab5.map</FILE>
+  <FILE>Lab5.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <STRING><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>31</LINE></STRING>
+  <USART_ISR><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>152</LINE></USART_ISR>
+  <MAIN><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>46</LINE></MAIN>
+  <INIT_USART_PINS><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>95</LINE></INIT_USART_PINS>
+  <INIT_USART><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>117</LINE></INIT_USART>
+  <TCC0_INIT><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>162</LINE></TCC0_INIT>
+  <IO_INIT><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>190</LINE></IO_INIT>
+  <LOOP><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>66</LINE></LOOP>
+  <ON_STAGE><FILE>C:\Users\Joshua\Dev\microP\Lab5\Lab5\Lab5\Lab5\Lab5_7.asm</FILE><LINE>78</LINE></ON_STAGE>
+ </LABELS>
+</ASSEMBLER_INFO>

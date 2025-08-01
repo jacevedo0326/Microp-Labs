@@ -1,0 +1,11 @@
+|Lab4S
+TRI_STATE_OE <= inst18.DB_MAX_OUTPUT_PORT_TYPE
+RE_L => inst18.IN0
+A6 => inst16.IN0
+A5 => inst16.IN1
+A7 => inst16.IN2
+CS2 => inst19.IN0
+FF_CLK_IN <= inst.DB_MAX_OUTPUT_PORT_TYPE
+WE_L => inst.IN0
+
+

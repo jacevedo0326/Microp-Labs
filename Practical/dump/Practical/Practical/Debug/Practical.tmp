@@ -1,0 +1,37 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATxmega128A1U"</DEVICE>
+ <WORKING_DIR>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128A1Udef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128a1udef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\Debug\Practical.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Practical.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Practical.map</FILE>
+  <FILE>Practical.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <MAIN><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>28</LINE></MAIN>
+  <TIMER_OVF_ISR><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>209</LINE></TIMER_OVF_ISR>
+  <EBI_INIT><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>176</LINE></EBI_INIT>
+  <IO_INIT><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>104</LINE></IO_INIT>
+  <TCC0_INIT><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>120</LINE></TCC0_INIT>
+  <TCC1_INIT><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>149</LINE></TCC1_INIT>
+  <READ_LOOP><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>48</LINE></READ_LOOP>
+  <TOGGLE_LOOP><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>62</LINE></TOGGLE_LOOP>
+  <LED_CONSTANT_ON><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>94</LINE></LED_CONSTANT_ON>
+  <ON_STAGE><FILE>C:\Users\Joshua\Dev\microP\Practical\dump\Practical\Practical\test.asm</FILE><LINE>78</LINE></ON_STAGE>
+ </LABELS>
+</ASSEMBLER_INFO>

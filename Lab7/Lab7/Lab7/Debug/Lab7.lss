@@ -1,0 +1,759 @@
+
+Lab7.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         00000570  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .data         00000002  00802000  00000570  00000604  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  2 .bss          00000003  00802002  00802002  00000606  2**0
+                  ALLOC
+  3 .comment      00000030  00000000  00000000  00000606  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  00000638  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 00000068  00000000  00000000  00000678  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   000052dc  00000000  00000000  000006e0  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 00003ce1  00000000  00000000  000059bc  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   000006b4  00000000  00000000  0000969d  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  00000198  00000000  00000000  00009d54  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    000044d9  00000000  00000000  00009eec  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    00000338  00000000  00000000  0000e3c5  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000058  00000000  00000000  0000e6fd  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	0c 94 fe 00 	jmp	0x1fc	; 0x1fc <__ctors_end>
+   4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+   8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+   c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  10:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  14:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  18:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  1c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  20:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  24:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  28:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  2c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  30:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  34:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  38:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  3c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  40:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  44:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  48:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  4c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  50:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  54:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  58:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  5c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  60:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  64:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  68:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  6c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  70:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  74:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  78:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  7c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  80:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  84:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  88:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  8c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  90:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  94:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  98:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  9c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  a0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  a4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  a8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  ac:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  b0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  b4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  b8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  bc:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  c0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  c4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  c8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  cc:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  d0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  d4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  d8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  dc:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  e0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  e4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  e8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  ec:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  f0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  f4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  f8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+  fc:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 100:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 104:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 108:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 10c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 110:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 114:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 118:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 11c:	0c 94 ba 01 	jmp	0x374	; 0x374 <__vector_71>
+ 120:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 124:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 128:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 12c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 130:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 134:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 138:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 13c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 140:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 144:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 148:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 14c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 150:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 154:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 158:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 15c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 160:	0c 94 63 02 	jmp	0x4c6	; 0x4c6 <__vector_88>
+ 164:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 168:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 16c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 170:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 174:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 178:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 17c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 180:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 184:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 188:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 18c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 190:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 194:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 198:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 19c:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1a0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1a4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1a8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1ac:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1b0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1b4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1b8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1bc:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1c0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1c4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1c8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1cc:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1d0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1d4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1d8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1dc:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1e0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1e4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1e8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1ec:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1f0:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1f4:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+ 1f8:	0c 94 24 01 	jmp	0x248	; 0x248 <__bad_interrupt>
+
+000001fc <__ctors_end>:
+ 1fc:	11 24       	eor	r1, r1
+ 1fe:	1f be       	out	0x3f, r1	; 63
+ 200:	cf ef       	ldi	r28, 0xFF	; 255
+ 202:	cd bf       	out	0x3d, r28	; 61
+ 204:	df e3       	ldi	r29, 0x3F	; 63
+ 206:	de bf       	out	0x3e, r29	; 62
+ 208:	00 e0       	ldi	r16, 0x00	; 0
+ 20a:	0c bf       	out	0x3c, r16	; 60
+ 20c:	18 be       	out	0x38, r1	; 56
+ 20e:	19 be       	out	0x39, r1	; 57
+ 210:	1a be       	out	0x3a, r1	; 58
+ 212:	1b be       	out	0x3b, r1	; 59
+
+00000214 <__do_copy_data>:
+ 214:	10 e2       	ldi	r17, 0x20	; 32
+ 216:	a0 e0       	ldi	r26, 0x00	; 0
+ 218:	b0 e2       	ldi	r27, 0x20	; 32
+ 21a:	e0 e7       	ldi	r30, 0x70	; 112
+ 21c:	f5 e0       	ldi	r31, 0x05	; 5
+ 21e:	00 e0       	ldi	r16, 0x00	; 0
+ 220:	0b bf       	out	0x3b, r16	; 59
+ 222:	02 c0       	rjmp	.+4      	; 0x228 <__do_copy_data+0x14>
+ 224:	07 90       	elpm	r0, Z+
+ 226:	0d 92       	st	X+, r0
+ 228:	a2 30       	cpi	r26, 0x02	; 2
+ 22a:	b1 07       	cpc	r27, r17
+ 22c:	d9 f7       	brne	.-10     	; 0x224 <__do_copy_data+0x10>
+ 22e:	1b be       	out	0x3b, r1	; 59
+
+00000230 <__do_clear_bss>:
+ 230:	20 e2       	ldi	r18, 0x20	; 32
+ 232:	a2 e0       	ldi	r26, 0x02	; 2
+ 234:	b0 e2       	ldi	r27, 0x20	; 32
+ 236:	01 c0       	rjmp	.+2      	; 0x23a <.do_clear_bss_start>
+
+00000238 <.do_clear_bss_loop>:
+ 238:	1d 92       	st	X+, r1
+
+0000023a <.do_clear_bss_start>:
+ 23a:	a5 30       	cpi	r26, 0x05	; 5
+ 23c:	b2 07       	cpc	r27, r18
+ 23e:	e1 f7       	brne	.-8      	; 0x238 <.do_clear_bss_loop>
+ 240:	0e 94 26 01 	call	0x24c	; 0x24c <main>
+ 244:	0c 94 b6 02 	jmp	0x56c	; 0x56c <_exit>
+
+00000248 <__bad_interrupt>:
+ 248:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+0000024c <main>:
+
+volatile int16_t adc_result; // Global variable to store ADC result
+volatile uint8_t new_conversion_flag = 0; // Flag to indicate new conversion
+volatile char current_input = 'B'; // Default to CdS cell (Brightness)
+
+int main(void){
+ 24c:	cf 93       	push	r28
+ 24e:	df 93       	push	r29
+ 250:	cd b7       	in	r28, 0x3d	; 61
+ 252:	de b7       	in	r29, 0x3e	; 62
+	// Initialize peripherals in proper order
+	led_init();
+ 254:	0e 94 9b 01 	call	0x336	; 0x336 <led_init>
+	usartd0_init();
+ 258:	0e 94 00 02 	call	0x400	; 0x400 <usartd0_init>
+	event_init();  // Initialize event system first
+ 25c:	0e 94 ad 01 	call	0x35a	; 0x35a <event_init>
+	tcc0_init();   // Then start timer
+ 260:	0e 94 47 01 	call	0x28e	; 0x28e <tcc0_init>
+	adc_init();    // Configure ADC to listen for events last
+ 264:	0e 94 68 01 	call	0x2d0	; 0x2d0 <adc_init>
+	
+	// Set initial input source to CdS cell
+	ADCA.CH0.MUXCTRL = ADC_CH_MUXPOS_PIN1_gc | ADC_CH_MUXNEG_PIN6_gc;
+ 268:	80 e0       	ldi	r24, 0x00	; 0
+ 26a:	92 e0       	ldi	r25, 0x02	; 2
+ 26c:	2a e0       	ldi	r18, 0x0A	; 10
+ 26e:	fc 01       	movw	r30, r24
+ 270:	21 a3       	std	Z+33, r18	; 0x21
+	
+	// Enable global interrupts
+	sei();
+ 272:	78 94       	sei
+	
+	while(1) {
+		// Check if new conversion is available
+		if(new_conversion_flag) {
+ 274:	80 91 02 20 	lds	r24, 0x2002	; 0x802002 <__data_end>
+ 278:	88 23       	and	r24, r24
+ 27a:	e1 f3       	breq	.-8      	; 0x274 <main+0x28>
+			// Clear the flag
+			new_conversion_flag = 0;
+ 27c:	10 92 02 20 	sts	0x2002, r1	; 0x802002 <__data_end>
+			
+			// Send binary data to SerialPlot
+			send_binary_data(adc_result);
+ 280:	80 91 03 20 	lds	r24, 0x2003	; 0x802003 <adc_result>
+ 284:	90 91 04 20 	lds	r25, 0x2004	; 0x802004 <adc_result+0x1>
+ 288:	0e 94 4b 02 	call	0x496	; 0x496 <send_binary_data>
+		}
+	}
+ 28c:	f3 cf       	rjmp	.-26     	; 0x274 <main+0x28>
+
+0000028e <tcc0_init>:
+}
+
+void tcc0_init(void){
+ 28e:	cf 93       	push	r28
+ 290:	df 93       	push	r29
+ 292:	1f 92       	push	r1
+ 294:	1f 92       	push	r1
+ 296:	cd b7       	in	r28, 0x3d	; 61
+ 298:	de b7       	in	r29, 0x3e	; 62
+	// Clear the count register
+	TCC0.CNT = 0;
+ 29a:	80 e0       	ldi	r24, 0x00	; 0
+ 29c:	98 e0       	ldi	r25, 0x08	; 8
+ 29e:	fc 01       	movw	r30, r24
+ 2a0:	10 a2       	std	Z+32, r1	; 0x20
+ 2a2:	11 a2       	std	Z+33, r1	; 0x21
+	
+	// Calculate period for 147 Hz overflow
+	// period = F_CPU / (CLK_PRESCA * SAMPLE_FREQ)
+	uint16_t period = (uint16_t)(F_CPU / (CLK_PRESCA * SAMPLE_FREQ));
+ 2a4:	84 ed       	ldi	r24, 0xD4	; 212
+ 2a6:	90 e0       	ldi	r25, 0x00	; 0
+ 2a8:	89 83       	std	Y+1, r24	; 0x01
+ 2aa:	9a 83       	std	Y+2, r25	; 0x02
+	TCC0.PER = period;
+ 2ac:	80 e0       	ldi	r24, 0x00	; 0
+ 2ae:	98 e0       	ldi	r25, 0x08	; 8
+ 2b0:	29 81       	ldd	r18, Y+1	; 0x01
+ 2b2:	3a 81       	ldd	r19, Y+2	; 0x02
+ 2b4:	fc 01       	movw	r30, r24
+ 2b6:	26 a3       	std	Z+38, r18	; 0x26
+ 2b8:	37 a3       	std	Z+39, r19	; 0x27
+	
+	// Start the timer with prescaler 64
+	TCC0.CTRLA = TC_CLKSEL_DIV64_gc;
+ 2ba:	80 e0       	ldi	r24, 0x00	; 0
+ 2bc:	98 e0       	ldi	r25, 0x08	; 8
+ 2be:	25 e0       	ldi	r18, 0x05	; 5
+ 2c0:	fc 01       	movw	r30, r24
+ 2c2:	20 83       	st	Z, r18
+}
+ 2c4:	00 00       	nop
+ 2c6:	0f 90       	pop	r0
+ 2c8:	0f 90       	pop	r0
+ 2ca:	df 91       	pop	r29
+ 2cc:	cf 91       	pop	r28
+ 2ce:	08 95       	ret
+
+000002d0 <adc_init>:
+
+void adc_init(void)
+{
+ 2d0:	cf 93       	push	r28
+ 2d2:	df 93       	push	r29
+ 2d4:	cd b7       	in	r28, 0x3d	; 61
+ 2d6:	de b7       	in	r29, 0x3e	; 62
+	// 12-bit signed, right-adjusted mode
+	ADCA.CTRLB = ADC_CONMODE_bm | ADC_RESOLUTION_12BIT_gc;
+ 2d8:	80 e0       	ldi	r24, 0x00	; 0
+ 2da:	92 e0       	ldi	r25, 0x02	; 2
+ 2dc:	20 e1       	ldi	r18, 0x10	; 16
+ 2de:	fc 01       	movw	r30, r24
+ 2e0:	21 83       	std	Z+1, r18	; 0x01
+	
+	// 2.5V voltage reference (AREFA)
+	ADCA.REFCTRL = ADC_REFSEL_AREFB_gc;
+ 2e2:	80 e0       	ldi	r24, 0x00	; 0
+ 2e4:	92 e0       	ldi	r25, 0x02	; 2
+ 2e6:	20 e3       	ldi	r18, 0x30	; 48
+ 2e8:	fc 01       	movw	r30, r24
+ 2ea:	22 83       	std	Z+2, r18	; 0x02
+	
+	// Set ADC clock prescaler
+	ADCA.PRESCALER = ADC_PRESCALER_DIV4_gc;
+ 2ec:	80 e0       	ldi	r24, 0x00	; 0
+ 2ee:	92 e0       	ldi	r25, 0x02	; 2
+ 2f0:	fc 01       	movw	r30, r24
+ 2f2:	14 82       	std	Z+4, r1	; 0x04
+	
+	// Differential input mode without gain
+	ADCA.CH0.CTRL = ADC_CH_INPUTMODE_DIFFWGAIN_gc;
+ 2f4:	80 e0       	ldi	r24, 0x00	; 0
+ 2f6:	92 e0       	ldi	r25, 0x02	; 2
+ 2f8:	23 e0       	ldi	r18, 0x03	; 3
+ 2fa:	fc 01       	movw	r30, r24
+ 2fc:	20 a3       	std	Z+32, r18	; 0x20
+	
+	// Configure ADC to start conversion on Event Channel 0
+	ADCA.EVCTRL = ADC_EVACT_CH0_gc | ADC_EVSEL_0123_gc;
+ 2fe:	80 e0       	ldi	r24, 0x00	; 0
+ 300:	92 e0       	ldi	r25, 0x02	; 2
+ 302:	21 e0       	ldi	r18, 0x01	; 1
+ 304:	fc 01       	movw	r30, r24
+ 306:	23 83       	std	Z+3, r18	; 0x03
+	
+	// Enable ADC interrupt on conversion complete
+	ADCA.CH0.INTCTRL = ADC_CH_INTLVL_LO_gc | ADC_CH_INTMODE_COMPLETE_gc;
+ 308:	80 e0       	ldi	r24, 0x00	; 0
+ 30a:	92 e0       	ldi	r25, 0x02	; 2
+ 30c:	21 e0       	ldi	r18, 0x01	; 1
+ 30e:	fc 01       	movw	r30, r24
+ 310:	22 a3       	std	Z+34, r18	; 0x22
+	
+	// Enable low-level interrupts in the PMIC
+	PMIC.CTRL |= PMIC_LOLVLEN_bm;
+ 312:	80 ea       	ldi	r24, 0xA0	; 160
+ 314:	90 e0       	ldi	r25, 0x00	; 0
+ 316:	20 ea       	ldi	r18, 0xA0	; 160
+ 318:	30 e0       	ldi	r19, 0x00	; 0
+ 31a:	f9 01       	movw	r30, r18
+ 31c:	22 81       	ldd	r18, Z+2	; 0x02
+ 31e:	21 60       	ori	r18, 0x01	; 1
+ 320:	fc 01       	movw	r30, r24
+ 322:	22 83       	std	Z+2, r18	; 0x02
+	
+	// Enable ADC after all configurations are complete
+	ADCA.CTRLA = ADC_ENABLE_bm;
+ 324:	80 e0       	ldi	r24, 0x00	; 0
+ 326:	92 e0       	ldi	r25, 0x02	; 2
+ 328:	21 e0       	ldi	r18, 0x01	; 1
+ 32a:	fc 01       	movw	r30, r24
+ 32c:	20 83       	st	Z, r18
+}
+ 32e:	00 00       	nop
+ 330:	df 91       	pop	r29
+ 332:	cf 91       	pop	r28
+ 334:	08 95       	ret
+
+00000336 <led_init>:
+
+void led_init(void){
+ 336:	cf 93       	push	r28
+ 338:	df 93       	push	r29
+ 33a:	cd b7       	in	r28, 0x3d	; 61
+ 33c:	de b7       	in	r29, 0x3e	; 62
+	PORTD.DIRSET = PIN6_bm;  // Set BLUE_PWM LED pin as output
+ 33e:	80 e6       	ldi	r24, 0x60	; 96
+ 340:	96 e0       	ldi	r25, 0x06	; 6
+ 342:	20 e4       	ldi	r18, 0x40	; 64
+ 344:	fc 01       	movw	r30, r24
+ 346:	21 83       	std	Z+1, r18	; 0x01
+	PORTD.OUTSET = PIN6_bm;  // Initial state of LED
+ 348:	80 e6       	ldi	r24, 0x60	; 96
+ 34a:	96 e0       	ldi	r25, 0x06	; 6
+ 34c:	20 e4       	ldi	r18, 0x40	; 64
+ 34e:	fc 01       	movw	r30, r24
+ 350:	25 83       	std	Z+5, r18	; 0x05
+}
+ 352:	00 00       	nop
+ 354:	df 91       	pop	r29
+ 356:	cf 91       	pop	r28
+ 358:	08 95       	ret
+
+0000035a <event_init>:
+
+void event_init(void){
+ 35a:	cf 93       	push	r28
+ 35c:	df 93       	push	r29
+ 35e:	cd b7       	in	r28, 0x3d	; 61
+ 360:	de b7       	in	r29, 0x3e	; 62
+	// Configure Event Channel 0 to use TCC0 overflow as event source
+	EVSYS.CH0MUX = EVSYS_CHMUX_TCC0_OVF_gc;
+ 362:	80 e8       	ldi	r24, 0x80	; 128
+ 364:	91 e0       	ldi	r25, 0x01	; 1
+ 366:	20 ec       	ldi	r18, 0xC0	; 192
+ 368:	fc 01       	movw	r30, r24
+ 36a:	20 83       	st	Z, r18
+}
+ 36c:	00 00       	nop
+ 36e:	df 91       	pop	r29
+ 370:	cf 91       	pop	r28
+ 372:	08 95       	ret
+
+00000374 <__vector_71>:
+
+// ADC conversion complete interrupt handler
+ISR(ADCA_CH0_vect) {
+ 374:	1f 92       	push	r1
+ 376:	0f 92       	push	r0
+ 378:	00 90 3f 00 	lds	r0, 0x003F	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 37c:	0f 92       	push	r0
+ 37e:	11 24       	eor	r1, r1
+ 380:	00 90 38 00 	lds	r0, 0x0038	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 384:	0f 92       	push	r0
+ 386:	10 92 38 00 	sts	0x0038, r1	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 38a:	00 90 3a 00 	lds	r0, 0x003A	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 38e:	0f 92       	push	r0
+ 390:	10 92 3a 00 	sts	0x003A, r1	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 394:	00 90 3b 00 	lds	r0, 0x003B	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 398:	0f 92       	push	r0
+ 39a:	10 92 3b 00 	sts	0x003B, r1	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 39e:	2f 93       	push	r18
+ 3a0:	8f 93       	push	r24
+ 3a2:	9f 93       	push	r25
+ 3a4:	ef 93       	push	r30
+ 3a6:	ff 93       	push	r31
+ 3a8:	cf 93       	push	r28
+ 3aa:	df 93       	push	r29
+ 3ac:	cd b7       	in	r28, 0x3d	; 61
+ 3ae:	de b7       	in	r29, 0x3e	; 62
+	// Read the ADC result
+	adc_result = ADCA.CH0.RES;
+ 3b0:	80 e0       	ldi	r24, 0x00	; 0
+ 3b2:	92 e0       	ldi	r25, 0x02	; 2
+ 3b4:	fc 01       	movw	r30, r24
+ 3b6:	84 a1       	ldd	r24, Z+36	; 0x24
+ 3b8:	95 a1       	ldd	r25, Z+37	; 0x25
+ 3ba:	80 93 03 20 	sts	0x2003, r24	; 0x802003 <adc_result>
+ 3be:	90 93 04 20 	sts	0x2004, r25	; 0x802004 <adc_result+0x1>
+	
+	// Toggle the BLUE_PWM LED
+	PORTD.OUTTGL = PIN6_bm;
+ 3c2:	80 e6       	ldi	r24, 0x60	; 96
+ 3c4:	96 e0       	ldi	r25, 0x06	; 6
+ 3c6:	20 e4       	ldi	r18, 0x40	; 64
+ 3c8:	fc 01       	movw	r30, r24
+ 3ca:	27 83       	std	Z+7, r18	; 0x07
+	
+	// Set the flag to indicate new conversion is available
+	new_conversion_flag = 1;
+ 3cc:	81 e0       	ldi	r24, 0x01	; 1
+ 3ce:	80 93 02 20 	sts	0x2002, r24	; 0x802002 <__data_end>
+}
+ 3d2:	00 00       	nop
+ 3d4:	df 91       	pop	r29
+ 3d6:	cf 91       	pop	r28
+ 3d8:	ff 91       	pop	r31
+ 3da:	ef 91       	pop	r30
+ 3dc:	9f 91       	pop	r25
+ 3de:	8f 91       	pop	r24
+ 3e0:	2f 91       	pop	r18
+ 3e2:	0f 90       	pop	r0
+ 3e4:	00 92 3b 00 	sts	0x003B, r0	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 3e8:	0f 90       	pop	r0
+ 3ea:	00 92 3a 00 	sts	0x003A, r0	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 3ee:	0f 90       	pop	r0
+ 3f0:	00 92 38 00 	sts	0x0038, r0	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 3f4:	0f 90       	pop	r0
+ 3f6:	00 92 3f 00 	sts	0x003F, r0	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 3fa:	0f 90       	pop	r0
+ 3fc:	1f 90       	pop	r1
+ 3fe:	18 95       	reti
+
+00000400 <usartd0_init>:
+
+void usartd0_init(void)
+{
+ 400:	cf 93       	push	r28
+ 402:	df 93       	push	r29
+ 404:	cd b7       	in	r28, 0x3d	; 61
+ 406:	de b7       	in	r29, 0x3e	; 62
+	#define BSEL     (32)
+	#define BSCALE   (-7)
+	/* Configure relevant TxD and RxD pins. */
+	PORTD.OUTSET = PIN3_bm;
+ 408:	80 e6       	ldi	r24, 0x60	; 96
+ 40a:	96 e0       	ldi	r25, 0x06	; 6
+ 40c:	28 e0       	ldi	r18, 0x08	; 8
+ 40e:	fc 01       	movw	r30, r24
+ 410:	25 83       	std	Z+5, r18	; 0x05
+	PORTD.DIRSET = PIN3_bm;
+ 412:	80 e6       	ldi	r24, 0x60	; 96
+ 414:	96 e0       	ldi	r25, 0x06	; 6
+ 416:	28 e0       	ldi	r18, 0x08	; 8
+ 418:	fc 01       	movw	r30, r24
+ 41a:	21 83       	std	Z+1, r18	; 0x01
+	PORTD.DIRCLR = PIN2_bm;
+ 41c:	80 e6       	ldi	r24, 0x60	; 96
+ 41e:	96 e0       	ldi	r25, 0x06	; 6
+ 420:	24 e0       	ldi	r18, 0x04	; 4
+ 422:	fc 01       	movw	r30, r24
+ 424:	22 83       	std	Z+2, r18	; 0x02
+	/* Configure baud rate. */
+	USARTD0.BAUDCTRLA = (uint8_t)BSEL;
+ 426:	80 ea       	ldi	r24, 0xA0	; 160
+ 428:	99 e0       	ldi	r25, 0x09	; 9
+ 42a:	20 e2       	ldi	r18, 0x20	; 32
+ 42c:	fc 01       	movw	r30, r24
+ 42e:	26 83       	std	Z+6, r18	; 0x06
+	USARTD0.BAUDCTRLB = (uint8_t)((BSCALE << 4)|(BSEL >> 8));
+ 430:	80 ea       	ldi	r24, 0xA0	; 160
+ 432:	99 e0       	ldi	r25, 0x09	; 9
+ 434:	20 e9       	ldi	r18, 0x90	; 144
+ 436:	fc 01       	movw	r30, r24
+ 438:	27 83       	std	Z+7, r18	; 0x07
+	/* Configure remainder of serial protocol. */
+	USARTD0.CTRLC = (USART_CMODE_ASYNCHRONOUS_gc |
+ 43a:	80 ea       	ldi	r24, 0xA0	; 160
+ 43c:	99 e0       	ldi	r25, 0x09	; 9
+ 43e:	23 e3       	ldi	r18, 0x33	; 51
+ 440:	fc 01       	movw	r30, r24
+ 442:	25 83       	std	Z+5, r18	; 0x05
+	USART_PMODE_ODD_gc       |
+	USART_CHSIZE_8BIT_gc)       &
+	~USART_SBMODE_bm;
+	/* Enable receiver and/or transmitter systems. */
+	USARTD0.CTRLB = USART_RXEN_bm | USART_TXEN_bm;
+ 444:	80 ea       	ldi	r24, 0xA0	; 160
+ 446:	99 e0       	ldi	r25, 0x09	; 9
+ 448:	28 e1       	ldi	r18, 0x18	; 24
+ 44a:	fc 01       	movw	r30, r24
+ 44c:	24 83       	std	Z+4, r18	; 0x04
+	
+	/* Enable USART receive interrupt */
+	USARTD0.CTRLA = USART_RXCINTLVL_LO_gc;
+ 44e:	80 ea       	ldi	r24, 0xA0	; 160
+ 450:	99 e0       	ldi	r25, 0x09	; 9
+ 452:	20 e1       	ldi	r18, 0x10	; 16
+ 454:	fc 01       	movw	r30, r24
+ 456:	23 83       	std	Z+3, r18	; 0x03
+}
+ 458:	00 00       	nop
+ 45a:	df 91       	pop	r29
+ 45c:	cf 91       	pop	r28
+ 45e:	08 95       	ret
+
+00000460 <usartd0_out_char>:
+
+void usartd0_out_char(char c)
+{
+ 460:	cf 93       	push	r28
+ 462:	df 93       	push	r29
+ 464:	1f 92       	push	r1
+ 466:	cd b7       	in	r28, 0x3d	; 61
+ 468:	de b7       	in	r29, 0x3e	; 62
+ 46a:	89 83       	std	Y+1, r24	; 0x01
+	while(!(USARTD0.STATUS & USART_DREIF_bm));
+ 46c:	00 00       	nop
+ 46e:	80 ea       	ldi	r24, 0xA0	; 160
+ 470:	99 e0       	ldi	r25, 0x09	; 9
+ 472:	fc 01       	movw	r30, r24
+ 474:	81 81       	ldd	r24, Z+1	; 0x01
+ 476:	88 2f       	mov	r24, r24
+ 478:	90 e0       	ldi	r25, 0x00	; 0
+ 47a:	80 72       	andi	r24, 0x20	; 32
+ 47c:	99 27       	eor	r25, r25
+ 47e:	89 2b       	or	r24, r25
+ 480:	b1 f3       	breq	.-20     	; 0x46e <usartd0_out_char+0xe>
+	USARTD0.DATA = c;
+ 482:	80 ea       	ldi	r24, 0xA0	; 160
+ 484:	99 e0       	ldi	r25, 0x09	; 9
+ 486:	29 81       	ldd	r18, Y+1	; 0x01
+ 488:	fc 01       	movw	r30, r24
+ 48a:	20 83       	st	Z, r18
+}
+ 48c:	00 00       	nop
+ 48e:	0f 90       	pop	r0
+ 490:	df 91       	pop	r29
+ 492:	cf 91       	pop	r28
+ 494:	08 95       	ret
+
+00000496 <send_binary_data>:
+
+// Function to send binary data to SerialPlot
+// SerialPlot expects data in little-endian format
+void send_binary_data(int16_t data)
+{
+ 496:	cf 93       	push	r28
+ 498:	df 93       	push	r29
+ 49a:	1f 92       	push	r1
+ 49c:	1f 92       	push	r1
+ 49e:	cd b7       	in	r28, 0x3d	; 61
+ 4a0:	de b7       	in	r29, 0x3e	; 62
+ 4a2:	89 83       	std	Y+1, r24	; 0x01
+ 4a4:	9a 83       	std	Y+2, r25	; 0x02
+	// Send low byte first (little-endian)
+	usartd0_out_char((char)(data & 0xFF));
+ 4a6:	89 81       	ldd	r24, Y+1	; 0x01
+ 4a8:	0e 94 30 02 	call	0x460	; 0x460 <usartd0_out_char>
+	
+	// Send high byte
+	usartd0_out_char((char)((data >> 8) & 0xFF));
+ 4ac:	89 81       	ldd	r24, Y+1	; 0x01
+ 4ae:	9a 81       	ldd	r25, Y+2	; 0x02
+ 4b0:	89 2f       	mov	r24, r25
+ 4b2:	99 0f       	add	r25, r25
+ 4b4:	99 0b       	sbc	r25, r25
+ 4b6:	0e 94 30 02 	call	0x460	; 0x460 <usartd0_out_char>
+}
+ 4ba:	00 00       	nop
+ 4bc:	0f 90       	pop	r0
+ 4be:	0f 90       	pop	r0
+ 4c0:	df 91       	pop	r29
+ 4c2:	cf 91       	pop	r28
+ 4c4:	08 95       	ret
+
+000004c6 <__vector_88>:
+
+// USART receive interrupt handler
+ISR(USARTD0_RXC_vect)
+{
+ 4c6:	1f 92       	push	r1
+ 4c8:	0f 92       	push	r0
+ 4ca:	00 90 3f 00 	lds	r0, 0x003F	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 4ce:	0f 92       	push	r0
+ 4d0:	11 24       	eor	r1, r1
+ 4d2:	00 90 38 00 	lds	r0, 0x0038	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 4d6:	0f 92       	push	r0
+ 4d8:	10 92 38 00 	sts	0x0038, r1	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 4dc:	00 90 3a 00 	lds	r0, 0x003A	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 4e0:	0f 92       	push	r0
+ 4e2:	10 92 3a 00 	sts	0x003A, r1	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 4e6:	00 90 3b 00 	lds	r0, 0x003B	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 4ea:	0f 92       	push	r0
+ 4ec:	10 92 3b 00 	sts	0x003B, r1	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 4f0:	2f 93       	push	r18
+ 4f2:	8f 93       	push	r24
+ 4f4:	9f 93       	push	r25
+ 4f6:	ef 93       	push	r30
+ 4f8:	ff 93       	push	r31
+ 4fa:	cf 93       	push	r28
+ 4fc:	df 93       	push	r29
+ 4fe:	1f 92       	push	r1
+ 500:	cd b7       	in	r28, 0x3d	; 61
+ 502:	de b7       	in	r29, 0x3e	; 62
+	// Read the received character
+	char received_char = USARTD0.DATA;
+ 504:	80 ea       	ldi	r24, 0xA0	; 160
+ 506:	99 e0       	ldi	r25, 0x09	; 9
+ 508:	fc 01       	movw	r30, r24
+ 50a:	80 81       	ld	r24, Z
+ 50c:	89 83       	std	Y+1, r24	; 0x01
+	
+	// Process command
+	if (received_char == 'b') {
+ 50e:	89 81       	ldd	r24, Y+1	; 0x01
+ 510:	82 36       	cpi	r24, 0x62	; 98
+ 512:	49 f4       	brne	.+18     	; 0x526 <__vector_88+0x60>
+		// Switch to CdS cell input
+		ADCA.CH0.MUXCTRL = ADC_CH_MUXPOS_PIN1_gc | ADC_CH_MUXNEG_PIN6_gc;
+ 514:	80 e0       	ldi	r24, 0x00	; 0
+ 516:	92 e0       	ldi	r25, 0x02	; 2
+ 518:	2a e0       	ldi	r18, 0x0A	; 10
+ 51a:	fc 01       	movw	r30, r24
+ 51c:	21 a3       	std	Z+33, r18	; 0x21
+		current_input = 'b';
+ 51e:	82 e6       	ldi	r24, 0x62	; 98
+ 520:	80 93 00 20 	sts	0x2000, r24	; 0x802000 <__DATA_REGION_ORIGIN__>
+		// PIN5 is the positive input and PIN4 is the negative input for J3
+		ADCA.CH0.MUXCTRL = ADC_CH_MUXPOS_PIN5_gc | ADC_CH_MUXNEG_PIN4_gc;
+		current_input = 'f';
+	}
+	// Ignore other characters
+ 524:	0b c0       	rjmp	.+22     	; 0x53c <__vector_88+0x76>
+	if (received_char == 'b') {
+		// Switch to CdS cell input
+		ADCA.CH0.MUXCTRL = ADC_CH_MUXPOS_PIN1_gc | ADC_CH_MUXNEG_PIN6_gc;
+		current_input = 'b';
+	}
+	else if (received_char == 'f') {
+ 526:	89 81       	ldd	r24, Y+1	; 0x01
+ 528:	86 36       	cpi	r24, 0x66	; 102
+ 52a:	41 f4       	brne	.+16     	; 0x53c <__vector_88+0x76>
+		// Switch to analog input jumper J3
+		// PIN5 is the positive input and PIN4 is the negative input for J3
+		ADCA.CH0.MUXCTRL = ADC_CH_MUXPOS_PIN5_gc | ADC_CH_MUXNEG_PIN4_gc;
+ 52c:	80 e0       	ldi	r24, 0x00	; 0
+ 52e:	92 e0       	ldi	r25, 0x02	; 2
+ 530:	28 e2       	ldi	r18, 0x28	; 40
+ 532:	fc 01       	movw	r30, r24
+ 534:	21 a3       	std	Z+33, r18	; 0x21
+		current_input = 'f';
+ 536:	86 e6       	ldi	r24, 0x66	; 102
+ 538:	80 93 00 20 	sts	0x2000, r24	; 0x802000 <__DATA_REGION_ORIGIN__>
+	}
+	// Ignore other characters
+ 53c:	00 00       	nop
+ 53e:	0f 90       	pop	r0
+ 540:	df 91       	pop	r29
+ 542:	cf 91       	pop	r28
+ 544:	ff 91       	pop	r31
+ 546:	ef 91       	pop	r30
+ 548:	9f 91       	pop	r25
+ 54a:	8f 91       	pop	r24
+ 54c:	2f 91       	pop	r18
+ 54e:	0f 90       	pop	r0
+ 550:	00 92 3b 00 	sts	0x003B, r0	; 0x80003b <__TEXT_REGION_LENGTH__+0x7de03b>
+ 554:	0f 90       	pop	r0
+ 556:	00 92 3a 00 	sts	0x003A, r0	; 0x80003a <__TEXT_REGION_LENGTH__+0x7de03a>
+ 55a:	0f 90       	pop	r0
+ 55c:	00 92 38 00 	sts	0x0038, r0	; 0x800038 <__TEXT_REGION_LENGTH__+0x7de038>
+ 560:	0f 90       	pop	r0
+ 562:	00 92 3f 00 	sts	0x003F, r0	; 0x80003f <__TEXT_REGION_LENGTH__+0x7de03f>
+ 566:	0f 90       	pop	r0
+ 568:	1f 90       	pop	r1
+ 56a:	18 95       	reti
+
+0000056c <_exit>:
+ 56c:	f8 94       	cli
+
+0000056e <__stop_program>:
+ 56e:	ff cf       	rjmp	.-2      	; 0x56e <__stop_program>

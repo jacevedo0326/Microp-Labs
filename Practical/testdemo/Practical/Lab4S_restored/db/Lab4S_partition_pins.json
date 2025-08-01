@@ -1,0 +1,41 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "TRI_STATE_OE",
+					"strict" : false
+				},
+				{
+					"name" : "FF_CLK_IN",
+					"strict" : false
+				},
+				{
+					"name" : "RE_L",
+					"strict" : false
+				},
+				{
+					"name" : "CS2",
+					"strict" : false
+				},
+				{
+					"name" : "A6",
+					"strict" : false
+				},
+				{
+					"name" : "A5",
+					"strict" : false
+				},
+				{
+					"name" : "A7",
+					"strict" : false
+				},
+				{
+					"name" : "WE_L",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

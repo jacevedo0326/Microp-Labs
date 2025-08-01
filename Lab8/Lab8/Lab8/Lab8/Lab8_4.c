@@ -1,0 +1,151 @@
+/*
+ * Lab8_4.c
+ *
+ * Created: 4/16/2025
+ * Author: joshua
+ */ 
+
+//Includes
+#include <avr/io.h>
+extern void clock_init(void);
+
+//defines
+#define F_CPU (32000000)
+#define B6_FREQ (1975.53)  // B6 note frequency in Hz
+
+// Sine wave lookup table with 256 points
+uint16_t sine[256] = {
+    0x800, 0x832, 0x864, 0x897, 0x8c9, 0x8fb, 0x92d, 0x95e,
+    0x990, 0x9c1, 0x9f2, 0xa22, 0xa53, 0xa82, 0xab2, 0xae1,
+    0xb10, 0xb3e, 0xb6c, 0xb99, 0xbc5, 0xbf1, 0xc1d, 0xc48,
+    0xc72, 0xc9b, 0xcc4, 0xcec, 0xd13, 0xd3a, 0xd5f, 0xd84,
+    0xda8, 0xdcb, 0xded, 0xe0f, 0xe2f, 0xe4f, 0xe6d, 0xe8a,
+    0xea7, 0xec2, 0xedd, 0xef6, 0xf0e, 0xf25, 0xf3b, 0xf50,
+    0xf64, 0xf77, 0xf88, 0xf99, 0xfa8, 0xfb6, 0xfc3, 0xfce,
+    0xfd9, 0xfe2, 0xfea, 0xff1, 0xff6, 0xffa, 0xffe, 0xfff,
+    0x1000, 0xfff, 0xffe, 0xffa, 0xff6, 0xff1, 0xfea, 0xfe2,
+    0xfd9, 0xfce, 0xfc3, 0xfb6, 0xfa8, 0xf99, 0xf88, 0xf77,
+    0xf64, 0xf50, 0xf3b, 0xf25, 0xf0e, 0xef6, 0xedd, 0xec2,
+    0xea7, 0xe8a, 0xe6d, 0xe4f, 0xe2f, 0xe0f, 0xded, 0xdcb,
+    0xda8, 0xd84, 0xd5f, 0xd3a, 0xd13, 0xcec, 0xcc4, 0xc9b,
+    0xc72, 0xc48, 0xc1d, 0xbf1, 0xbc5, 0xb99, 0xb6c, 0xb3e,
+    0xb10, 0xae1, 0xab2, 0xa82, 0xa53, 0xa22, 0x9f2, 0x9c1,
+    0x990, 0x95e, 0x92d, 0x8fb, 0x8c9, 0x897, 0x864, 0x832,
+    0x800, 0x7ce, 0x79c, 0x769, 0x737, 0x705, 0x6d3, 0x6a2,
+    0x670, 0x63f, 0x60e, 0x5de, 0x5ad, 0x57e, 0x54e, 0x51f,
+    0x4f0, 0x4c2, 0x494, 0x467, 0x43b, 0x40f, 0x3e3, 0x3b8,
+    0x38e, 0x365, 0x33c, 0x314, 0x2ed, 0x2c6, 0x2a1, 0x27c,
+    0x258, 0x235, 0x213, 0x1f1, 0x1d1, 0x1b1, 0x193, 0x176,
+    0x159, 0x13e, 0x123, 0x10a, 0xf2, 0xdb, 0xc5, 0xb0,
+    0x9c, 0x89, 0x78, 0x67, 0x58, 0x4a, 0x3d, 0x32,
+    0x27, 0x1e, 0x16, 0xf, 0xa, 0x6, 0x2, 0x1,
+    0x0, 0x1, 0x2, 0x6, 0xa, 0xf, 0x16, 0x1e,
+    0x27, 0x32, 0x3d, 0x4a, 0x58, 0x67, 0x78, 0x89,
+    0x9c, 0xb0, 0xc5, 0xdb, 0xf2, 0x10a, 0x123, 0x13e,
+    0x159, 0x176, 0x193, 0x1b1, 0x1d1, 0x1f1, 0x213, 0x235,
+    0x258, 0x27c, 0x2a1, 0x2c6, 0x2ed, 0x314, 0x33c, 0x365,
+    0x38e, 0x3b8, 0x3e3, 0x40f, 0x43b, 0x467, 0x494, 0x4c2,
+    0x4f0, 0x51f, 0x54e, 0x57e, 0x5ad, 0x5de, 0x60e, 0x63f,
+    0x670, 0x6a2, 0x6d3, 0x705, 0x737, 0x769, 0x79c, 0x7ce,
+};
+
+// Function prototypes
+void dac_init(void);
+void tcc0_init(void);
+void event_init(void);
+void dma_init(void);
+void pin_setup(void);
+
+int main(void)
+{
+    // Initialize system clock to 32MHz
+    clock_init();
+    
+    // Set up pins first
+    pin_setup();
+    
+    // Initialize peripherals
+    dac_init();
+    tcc0_init();
+    event_init();
+    dma_init();
+    
+    // Main loop - DMA and events handle everything now
+    while(1);
+}
+
+void dac_init(void) {
+    // Use AREFB as reference with right-adjusted data
+    DACA.CTRLC = DAC_REFSEL_AREFB_gc;
+    
+    // Single channel mode (only channel 1)
+    // Enable event triggering for channel 1
+    DACA.CTRLB = DAC_CHSEL_SINGLE1_gc | DAC_CH1TRIG_bm;
+    
+    // Configure DAC to convert on event channel 0
+    DACA.EVCTRL = DAC_EVSEL_0_gc;
+    
+    // Enable channel 1 and the DAC module
+    DACA.CTRLA = DAC_CH1EN_bm | DAC_ENABLE_bm;
+}
+
+void tcc0_init(void) {
+    // Clear count register
+    TCC0.CNT = 0;
+    
+    // Calculate period 
+    TCC0.PER = 63.27;  
+    
+    // Start timer with prescaler of 1 (no division)
+    TCC0.CTRLA = TC_CLKSEL_DIV1_gc;
+}
+
+void event_init(void) {
+    // Configure Event Channel 0 to use TCC0 overflow as event source
+    EVSYS.CH0MUX = EVSYS_CHMUX_TCC0_OVF_gc;
+}
+
+void dma_init(void) {
+    // Reset entire DMA peripheral
+    DMA.CTRL |= DMA_RESET_bm;
+    
+    // Configure DMA for 2-byte bursts
+    DMA.CH0.CTRLA = DMA_CH_SINGLE_bm | DMA_CH_BURSTLEN_2BYTE_gc | DMA_CH_REPEAT_bm;
+    
+    // Configure address control - key change: using INC instead of FIXED for destination
+    DMA.CH0.ADDRCTRL = DMA_CH_SRCRELOAD_BLOCK_gc | DMA_CH_SRCDIR_INC_gc | 
+                       DMA_CH_DESTRELOAD_BURST_gc | DMA_CH_DESTDIR_INC_gc;
+    
+    // Key change: Set trigger source to DAC channel 1 directly
+    DMA.CH0.TRIGSRC = DMA_CH_TRIGSRC_TCC0_OVF_gc;
+    
+    // Set transfer count (256 16-bit values = 512 bytes)
+    DMA.CH0.TRFCNT = (uint16_t)(sizeof(sine));
+    
+    // Source address: sine table
+    DMA.CH0.SRCADDR0 = (uint8_t)((uintptr_t)sine);
+    DMA.CH0.SRCADDR1 = (uint8_t)(((uintptr_t)sine) >> 8);
+    DMA.CH0.SRCADDR2 = (uint8_t)(((uint32_t)((uintptr_t)sine)) >> 16);
+    
+    // Destination address: DAC channel 1 data register
+    DMA.CH0.DESTADDR0 = (uint8_t)((uintptr_t)&DACA.CH1DATA);
+    DMA.CH0.DESTADDR1 = (uint8_t)(((uintptr_t)&DACA.CH1DATA) >> 8);
+    DMA.CH0.DESTADDR2 = (uint8_t)(((uint32_t)((uintptr_t)&DACA.CH1DATA)) >> 16);
+    
+    // Enable DMA channel 0
+    DMA.CH0.CTRLA |= DMA_CH_ENABLE_bm;
+    
+    // Enable DMA controller
+    DMA.CTRL |= DMA_ENABLE_bm;
+}
+
+void pin_setup(void){
+    // Set up the shutdown pin for the audio amplifier - PC7
+    // Drive shutdown pin high to prevent shutdown
+    PORTC.OUTSET = PIN7_bm;
+    PORTC.DIRSET = PIN7_bm;
+    
+    // Make speaker pin an output
+    PORTA.OUTSET = PIN3_bm;
+    PORTA.DIRSET = PIN3_bm;
+}

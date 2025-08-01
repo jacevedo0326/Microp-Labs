@@ -1,0 +1,37 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATxmega128A1U"</DEVICE>
+ <WORKING_DIR>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128A1Udef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\XMEGAA_DFP\1.3.146\avrasm\inc\ATxmega128a1udef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\Debug\Lab1.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Lab1.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Lab1.map</FILE>
+  <FILE>Lab1.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <IN_TABLE><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>26</LINE></IN_TABLE>
+  <IN_TABLE_END><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>31</LINE></IN_TABLE_END>
+  <OUT_TABLE><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>37</LINE></OUT_TABLE>
+  <MAIN><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>50</LINE></MAIN>
+  <LOOP><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>60</LINE></LOOP>
+  <DONE><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>92</LINE></DONE>
+  <CHECK_1><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>66</LINE></CHECK_1>
+  <FAILED_CHECK1><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>80</LINE></FAILED_CHECK1>
+  <GREATER_EQUAL_70><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>75</LINE></GREATER_EQUAL_70>
+  <LESS_THAN_110><FILE>C:\Users\Joshua\Dev\microP\Lab1\Lab1\Lab1\main.asm</FILE><LINE>86</LINE></LESS_THAN_110>
+ </LABELS>
+</ASSEMBLER_INFO>
